@@ -1,4 +1,4 @@
-# Portfolio profesional de Adrián Sanchis
+# Adrián Sanchis | Professional Portfolio
 
 Sitio estático bilingüe en HTML, CSS y JavaScript, sin dependencias externas ni analítica. GitHub Pages publica la rama `main` desde la raíz. Abre `index.html` para verlo localmente.
 
