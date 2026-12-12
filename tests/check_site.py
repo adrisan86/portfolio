@@ -36,6 +36,12 @@ class Portfolio(unittest.TestCase):
                 for target in attrs.get(attr, "").split():
                     self.assertIn(target, self.ids)
 
+    def test_static_navigation(self):
+        for name, target in [("contact-link", "contact"), ("ux-up", "top")]:
+            links = [a for tag, a in self.tags if tag == "a" and name in a.get("class", "").split()]
+            self.assertEqual([a["href"] for a in links], ["#es-" + target, "#en-" + target])
+            self.assertTrue(all(a.get("aria-label") for a in links))
+
     def test_language_parity(self):
         suffixes = lambda lang: {i[3:] for i in self.ids if i.startswith(lang + "-")}
         self.assertEqual(suffixes("es"), suffixes("en"))

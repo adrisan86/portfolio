@@ -107,3 +107,13 @@
 @media print {
   .ux-up, .ux-dialog, .ux-progress, .ux-filter-note { display: none !important }
 }
+
+@media screen {
+  .static .ux-up { bottom: calc(5.5rem + env(safe-area-inset-bottom)) }
+  .footer .ux-up { color: white; background: #116960; border-color: #116960 }
+  .footer .ux-up:hover { background: #152f30; color: white }
+}
+@media screen and (max-width: 59rem) {
+  .static .bar nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 }
+  .static .bar nav a { min-height: 2.75rem; padding-inline: .25rem; font-size: .94rem }
+}

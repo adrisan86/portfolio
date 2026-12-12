@@ -2,8 +2,6 @@
   "use strict";
   const pages = [...document.querySelectorAll(".lang[data-lang]")];
   const icons = {
-    up: "M12 20V4m-7 7 7-7 7 7",
-    mail: "M3 5h18v14H3z M3 6l9 7 9-7",
     next: "M9 5l7 7-7 7",
     close: "M6 6l12 12M6 18 18 6"
   };
@@ -25,15 +23,9 @@
   }
 
   function setupContact(page, es) {
-    const header = page.querySelector(".bar .contact-link");
     const email = page.querySelector('a[href^="mailto:"]');
     const linkedin = page.querySelector('a[href*="linkedin.com/in/"]');
     if (!email && !linkedin) return;
-    if (header) {
-      const label = es ? "Contáctame" : "Contact me";
-      header.replaceChildren(icon("mail"), el("span", "ux-contact-label", label));
-      header.setAttribute("aria-label", label);
-    }
 
     const dialog = el("dialog", "ux-dialog");
     dialog.id = page.dataset.lang + "-write";
@@ -121,12 +113,8 @@
     const progress = el("div", "ux-progress");
     progress.setAttribute("aria-hidden", "true");
     mast.append(progress);
-    const top = page.querySelector('.footer a[href$="-start"]') || el("a", "");
-    top.className = "ux-up";
+    const top = page.querySelector(".footer .ux-up");
     top.href = "#" + page.dataset.lang + "-start";
-    top.setAttribute("aria-label", es ? "Volver al inicio" : "Back to top");
-    top.replaceChildren(icon("up"));
-    page.querySelector("footer").append(top);
     setupContact(page, es);
     setupFilters(page, es);
     return { page, progress };
