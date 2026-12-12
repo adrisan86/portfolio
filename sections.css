@@ -1,0 +1,240 @@
+/* Each label and its live region occupy consecutive rows. The original radios
+   stay in one native keyboard group and also work without JavaScript. */
+@media screen {
+  .flow-feature, .lab-figure {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+  }
+  .flow-map {
+    --rail: #176580;
+    --inset: clamp(1.05rem, 2.4vw, 2rem);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    margin: 0;
+  }
+  .flow-map .flow-nodes, .flow-map .flow-panels { display: contents }
+  .flow-map .flow-number, .flow-map .flow-eyebrow { display: none }
+  .flow-map .flow-node, .flow-map .flow-panel {
+    grid-column: 1;
+    border: 0;
+    border-inline-start: 3px solid #d5dfdd;
+    border-radius: 0;
+    margin: 0;
+    padding-inline: var(--inset) .25rem;
+  }
+  .flow-map .flow-node {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 1rem;
+    color: #607270;
+    font-size: clamp(1.15rem, 1.8vw, 1.48rem);
+    font-weight: 500;
+    background: transparent;
+    transition: color .18s, border-color .18s;
+  }
+  .flow-map .flow-node::after {
+    content: "";
+    width: .38em;
+    height: .38em;
+    border-right: 1.6px solid;
+    border-bottom: 1.6px solid;
+    margin-right: .4rem;
+    transform: rotate(-45deg);
+    transition: transform .2s;
+    flex-shrink: 0;
+  }
+  .flow-map .flow-node:hover { color: var(--rail); border-color: #93b5bc }
+  .flow-map .flow-node:nth-child(1) { grid-row: 1 }
+  .flow-map .flow-node:nth-child(2) { grid-row: 3 }
+  .flow-map .flow-node:nth-child(3) { grid-row: 5 }
+  .flow-map .flow-node:nth-child(4) { grid-row: 7 }
+  .flow-map .flow-panel:nth-child(1) { grid-row: 2 }
+  .flow-map .flow-panel:nth-child(2) { grid-row: 4 }
+  .flow-map .flow-panel:nth-child(3) { grid-row: 6 }
+  .flow-map .flow-panel:nth-child(4) { grid-row: 8 }
+  .flow-map .flow-choice:nth-of-type(1):checked ~ .flow-nodes label:nth-child(1),
+  .flow-map .flow-choice:nth-of-type(2):checked ~ .flow-nodes label:nth-child(2),
+  .flow-map .flow-choice:nth-of-type(3):checked ~ .flow-nodes label:nth-child(3),
+  .flow-map .flow-choice:nth-of-type(4):checked ~ .flow-nodes label:nth-child(4) {
+    background: transparent;
+    color: #152f30;
+    border-color: var(--rail);
+    font-weight: 730;
+    padding-bottom: .6rem;
+  }
+  .flow-map .flow-choice:nth-of-type(1):checked ~ .flow-nodes label:nth-child(1)::after,
+  .flow-map .flow-choice:nth-of-type(2):checked ~ .flow-nodes label:nth-child(2)::after,
+  .flow-map .flow-choice:nth-of-type(3):checked ~ .flow-nodes label:nth-child(3)::after,
+  .flow-map .flow-choice:nth-of-type(4):checked ~ .flow-nodes label:nth-child(4)::after {
+    transform: rotate(45deg);
+    color: var(--rail);
+  }
+  .flow-map .flow-panel {
+    border-color: var(--rail);
+    padding-block: 0 1.45rem;
+    color: #455e5e;
+    line-height: 1.6;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+  }
+  .flow-map .flow-title { color: var(--rail); font-size: 1.02rem; margin-bottom: .25rem }
+  .flow-map .flow-panel p { max-width: 58ch }
+
+  /* Keep the years in a stable column, even when a role expands. */
+  .experience .section-head { display: block }
+  .experience .timeline {
+    --year: 20%;
+    --space: clamp(1rem, 3.2vw, 3rem);
+    --axis: 2.3rem;
+    position: relative;
+    margin-top: 1.7rem;
+    isolation: isolate;
+  }
+  .timeline::before, .timeline::after {
+    content: "";
+    position: absolute;
+    left: var(--year);
+    width: 2px;
+    top: var(--axis);
+    bottom: 0;
+    background: #d3ded9;
+    z-index: -1;
+    transform-origin: top;
+  }
+  .timeline::after {
+    background: #116960;
+    transform: scaleY(var(--progress, 1));
+  }
+  .timeline .role { border: 0; position: relative }
+  .timeline .role::before {
+    content: "";
+    position: absolute;
+    top: var(--axis);
+    left: calc(var(--year) + 1px);
+    transform: translate(-50%, -50%);
+    width: .64rem;
+    height: .64rem;
+    border-radius: 50%;
+    background: #fbfaf6;
+    border: 2px solid #769893;
+    box-shadow: 0 0 0 5px #fbfaf6;
+    pointer-events: none;
+  }
+  .timeline .role.reached::before { background: #116960; border-color: #116960 }
+  .timeline .role[open]::before { background: #ed795d; border-color: #152f30 }
+  .timeline .role summary {
+    display: grid;
+    grid-template-columns: var(--year) minmax(0, 1fr) 1.6rem;
+    align-items: start;
+    gap: 0;
+    padding: 1.4rem 0;
+    line-height: 1.4;
+    scroll-margin-top: 1rem;
+  }
+  .timeline .role summary .date {
+    padding: .18rem .8rem 0 0;
+    font-weight: 560;
+    font-size: clamp(.85rem, 1.5vw, 1.13rem);
+    color: #476460;
+    letter-spacing: -.025em;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  .timeline .role summary > span:nth-child(2) {
+    grid-column: 2;
+    padding-inline: var(--space) .5rem;
+    overflow-wrap: anywhere;
+  }
+  .timeline .role summary .toggle {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    line-height: 1.15;
+  }
+  .timeline .role strong { font-size: clamp(1.12rem, 2vw, 1.55rem); line-height: 1.22 }
+  .timeline .role-name { padding:0; font-size: 1rem; color: #116960; margin: .35rem 0 }
+  .timeline .role-lead { max-width: 64ch; line-height: 1.6 }
+  .timeline .role ul {
+    margin: -.6rem 0 0 calc(var(--year) + var(--space));
+    padding: 0 0 1.75rem;
+    max-width: 64ch;
+    list-style: none;
+    overflow-wrap: anywhere;
+  }
+  .timeline .role li + li { margin-top: .75rem }
+  @media (max-width: 33rem) {
+    .timeline .role summary .date { line-height: 1.45; max-width: 5ch; padding-right: 0 }
+    .timeline .role summary { grid-template-columns: var(--year) minmax(0, 1fr) 1.05rem }
+    .timeline .role .role-name { font-size: .92rem }
+  }
+
+  .section.background {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(2rem,4.2vw,4rem);
+  }
+  .section.background h2 { font-size: clamp(2rem, 3.8vw, 3.3rem) }
+  .background .degree {
+    margin-top: 1.4rem;
+    max-width: 38ch;
+    color: #476460;
+    font-weight: 500;
+    font-size: 1.06rem;
+  }
+  .section.background ul {
+    margin: 0;
+    grid-area: 1/2/3/3;
+    display: block;
+  }
+  .section.background li {
+    position: relative;
+    padding: 1.25rem 0 1.25rem 4.65rem;
+    border-bottom: 1px solid #d5dfdd;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .section.background li:last-child { border-bottom: 0 }
+  .background li strong {
+    margin-bottom: .25rem;
+    font-size: 1.24rem;
+    letter-spacing: -.03em;
+  }
+  .background .skill-mark {
+    position: absolute;
+    top: 1.45rem;
+    left: 0;
+    width: 3.45rem;
+    height: 3.45rem;
+    padding: .58rem;
+    color: #116960;
+    background: #dfede4;
+    border-radius: 48% 52% 55% 45% / 52% 43% 57% 48%;
+  }
+  .background li:nth-child(2) .skill-mark { background: #fbe0ce; color: #923d24 }
+  .background li:nth-child(3) .skill-mark { background: #dfecef; color: #175672 }
+  .background li:nth-child(4) .skill-mark { background: #f6e8c6; color: #775012 }
+  .background li:not(:has(.skill-mark)) { padding-left: 0 }
+  @media (max-width: 59rem) {
+    .section.background { display: block }
+    .section.background ul { margin-top: 1rem }
+    .background .degree { max-width: none }
+    .section.background li { padding-left: 3.75rem }
+    .background .skill-mark { width: 2.9rem; height: 2.9rem }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .flow-panel p, .timeline .role[open] ul, .background li.entered {
+      animation: section-entry .38s cubic-bezier(.16,.78,.28,1) both;
+    }
+    .background li.entered .skill-mark { animation: skill-entry .55s ease-out both }
+    @keyframes section-entry { from { opacity: .25; transform: translateY(9px) } }
+    @keyframes skill-entry { from { transform: rotate(-15deg) scale(.8) } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .flow-map .flow-node, .flow-map .flow-node::after { transition: none }
+  }
+}
+@media print { .skill-mark {display:none} }

@@ -1,0 +1,109 @@
+@media screen {
+  :root { scroll-padding-bottom: 5rem }
+  .mast {
+    background: rgb(251 250 246 / 95%); backdrop-filter: blur(14px);
+    border-color: #152f301a; z-index: 20;
+  }
+  .ux-progress {
+    position: absolute; bottom: -1px; left: 0; width: 100%; height: 3px;
+    background: #116960; transform: scaleX(0); transform-origin: left;
+  }
+  .bar .tools { gap: .75rem }
+  .bar .contact-link {
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 100px; color: white; background: #116960; gap: .55rem;
+  }
+  .bar .contact-link:hover, .ux-channel.ux-email:hover { background: #152f30; color: white }
+  .bar nav a { position: relative; color: #435e5b }
+  .bar nav a[aria-current] { color: #116960; font-weight: 700 }
+  .bar nav a[aria-current]::after {
+    content: ""; height: 2px; background: #116960; position: absolute;
+    inset: auto 0 .2rem; border-radius: 2px;
+  }
+  .bar .language { color: #152f30; min-width: 2.75rem; justify-content: center }
+  .bar .menu { border: 1px solid #c1d1cb; border-radius: 50%; color: #152f30 }
+  .bar .menu[aria-expanded="true"] { background: #e4efea }
+  .ux-up, .ux-close {
+    display: grid; place-items: center; width: 2.85rem; height: 2.85rem; border-radius: 50%;
+    color: #152f30; background: #fbfaf6; border: 1px solid #afc5c0;
+  }
+  .ux-up {
+    position: fixed; right: max(1rem,env(safe-area-inset-right));
+    bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 12;
+    box-shadow: 0 3px 14px #152f3015;
+  }
+  .ux-up:hover, .ux-close:hover { background: #e2eee8 }
+  .lang .footer { padding-right: 5rem }
+  .ux-dialog {
+    position: fixed; margin: auto; width: min(25rem, 92vw); max-height: 85dvh;
+    padding: clamp(1.25rem,5vw,2rem); background: #fbfaf6; color: #152f30;
+    border: 1px solid #d5e0dc; border-radius: 1.6rem; box-shadow: 0 18px 70px #112c2733;
+  }
+  .ux-dialog::backdrop { background: #10292865; backdrop-filter: blur(3px) }
+  .ux-close { position: absolute; right: 1rem; top: 1rem }
+  .ux-dialog .ux-title { padding-right: 2.4rem; font-size: 1.85rem; letter-spacing: -.035em }
+  .ux-dialog .ux-note { color: #435e5b; margin: 1rem 0 1.5rem }
+  .ux-channel {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: .8rem 1.1rem; gap: 1rem; margin-top: .75rem; text-decoration: none;
+    border-radius: 2rem; border: 1px solid #116960; color: #116960; font-weight: 650;
+  }
+  .ux-channel:hover { background: #e2eee8 }
+  .ux-channel.ux-email { background: #116960; color: white }
+  .projects .filters { display: flex; gap: .45rem; margin-bottom: .6rem }
+  .projects .filters button {
+    border: 1px solid #b0c5bf; border-radius: 2rem; background: transparent;
+    color: #21564f; padding: .55rem 1rem; min-height: 2.8rem; font-weight: 600;
+  }
+  .projects .filters button:hover { background: #e2eee8 }
+  .projects .filters button[aria-pressed=true] { border-color: #116960; background: #116960; color: white }
+  .ux-filter-note { margin: 0 0 1.3rem; color: #435e5b; font-size: .85rem }
+  .ux-up:focus-visible, .ux-dialog :focus-visible, .bar :focus-visible, .filters :focus-visible {
+    outline: 3px solid #a34a31; outline-offset: 3px;
+  }
+}
+@media screen and (min-width: 59.01rem) and (max-width: 70rem) {
+  .mast .bar { padding-inline: 3vw; gap: .7rem }
+  .mast .bar nav { gap: .95rem }
+  .mast .bar nav a { font-size: .91rem }
+}
+@media screen and (max-width: 59rem) {
+  .bar .contact-mobile { display: none }
+  .mast .bar:has(.menu:not([hidden])) nav {
+    padding: .6rem var(--gutter) 1rem; gap: .1rem;
+    max-height: calc(100dvh - var(--bar)); overflow: auto;
+    border-radius: 0 0 1.25rem 1.25rem; background: #fbfaf6;
+    box-shadow: 0 18px 25px #152f3012;
+  }
+  .bar nav a { padding-inline: .9rem; border-radius: .65rem; font-size: 1rem }
+  .bar nav a[aria-current] { background: #e2eee8 }
+  .bar nav a[aria-current]::after { inset: 30% auto 30% 0; height: auto; width: 3px }
+  .bar .tools { gap: .35rem }
+  .ux-up { right: max(.8rem,env(safe-area-inset-right)) }
+}
+@media screen and (max-width: 34rem) {
+  .bar .contact-link { width: 2.75rem; height: 2.75rem; padding: 0 }
+  .bar .contact-link .ux-contact-label, .bar .language .icon { display: none }
+  .projects .filters {
+    display: grid; grid-template-columns: minmax(0,1.08fr) minmax(0,1fr) minmax(0,1.15fr);
+    gap: .2rem;
+  }
+  .projects .filters button {
+    font-size: clamp(.75rem,3.35vw,.92rem); line-height: 1.18; padding: .35rem .1rem;
+    border-radius: .9rem; min-height: 3.25rem; overflow-wrap: anywhere;
+  }
+  .ux-filter-note { font-size: .8rem }
+}
+@media screen and (max-width: 23rem) {
+  .bar .tools { gap: .15rem }
+  .bar .brand { font-size: .9rem; gap: .3rem }
+  .bar .brand img { width: 1.75rem; height: 1.75rem }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .ux-up, .ux-channel, .projects .filters button, .bar .contact-link { transition: background .2s, color .2s }
+  .ux-dialog[open] { animation: ux-arrive .2s ease-out }
+  @keyframes ux-arrive { from { opacity: 0; transform: translateY(8px) } }
+}
+@media print {
+  .ux-up, .ux-dialog, .ux-progress, .ux-filter-note { display: none !important }
+}
