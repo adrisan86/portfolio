@@ -70,3 +70,5 @@ h2 em{color:var(--blue)}
 @media print{.motion-toggle{display:none}}
 .footer .ux-up{justify-content:center}
 @media (prefers-reduced-motion:reduce){.motion-toggle{display:none}}
+.motion-toggle::before{content:"";display:block;width:12px;height:14px;margin:auto;border-inline:4px solid currentColor;box-sizing:border-box}
+.motion-toggle.paused::before{width:0;height:0;border:8px solid transparent;border-left:13px solid currentColor;border-right:0;transform:translateX(1px)}

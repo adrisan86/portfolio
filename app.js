@@ -93,7 +93,7 @@ for (const diagram of document.querySelectorAll(".diagram")) {
   let paused = motion.matches;
   function renderMotion() {
     diagram.src = paused ? "api.svg#still" : "api.svg";
-    toggle.textContent = paused ? "▶" : "Ⅱ";
+    toggle.classList.toggle("paused", paused);
     toggle.setAttribute("aria-label", paused
       ? (es ? "Reproducir animación" : "Play animation")
       : (es ? "Pausar animación" : "Pause animation"));
