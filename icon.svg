@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
-  <rect x="1" y="1" width="38" height="38" rx="11" fill="#4047ef"/>
-  <path d="M7 28 14.2 12 21 28M10.5 22h7.6M32 14c-2.6-3.1-9.2-2.6-9.2 1.7 0 5.2 9.4 2.4 9.4 8.2 0 4.7-6.2 5.2-9.6 2.8" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Adrián Sanchis</title>
+  <path d="M8 33V17a9 9 0 0 1 18 0v14a7 7 0 0 0 14 0V15" fill="none" stroke="#116960" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="8" cy="34" r="6.8" fill="#152f30"/>
+  <circle cx="40" cy="14" r="6.8" fill="#ed795d"/>
 </svg>
