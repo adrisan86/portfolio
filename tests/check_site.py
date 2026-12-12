@@ -36,6 +36,12 @@ class Portfolio(unittest.TestCase):
                 for target in attrs.get(attr, "").split():
                     self.assertIn(target, self.ids)
 
+    def test_static_navigation(self):
+        for name, target in [("contact-link", "contact"), ("ux-up", "top")]:
+            links = [a for tag, a in self.tags if tag == "a" and name in a.get("class", "").split()]
+            self.assertEqual([a["href"] for a in links], ["#es-" + target, "#en-" + target])
+            self.assertTrue(all(a.get("aria-label") for a in links))
+
     def test_language_parity(self):
         suffixes = lambda lang: {i[3:] for i in self.ids if i.startswith(lang + "-")}
         self.assertEqual(suffixes("es"), suffixes("en"))
@@ -46,12 +52,23 @@ class Portfolio(unittest.TestCase):
     def test_projects_and_filters(self):
         groups = Counter(a["data-category"] for _, a in self.tags if "data-category" in a)
         filters = Counter(a["data-filter"] for _, a in self.tags if "data-filter" in a)
-        self.assertEqual(set(filters), set(groups) | {"show"})
+        self.assertEqual(set(filters), set(groups))
         self.assertTrue(all(n == 2 for n in filters.values()))
         links = [a.get("href") for tag, a in self.tags if tag == "a"]
         for repo in ("integration-desk", "image-to-cad-community", "smart-grocery-basket",
                      "jobnavigator-community", "ritmo-player", "absolute-ear-community"):
             self.assertGreaterEqual(links.count("https://github.com/adrisan86/" + repo), 2)
+
+    def test_contact_and_downloads(self):
+        links = [a for tag, a in self.tags if tag == "a"]
+        emails = [a["href"] for a in links if a.get("href", "").startswith("mailto:")]
+        self.assertEqual(len(emails), 2)
+        for link in emails:
+            self.assertRegex(link, r"^mailto:[^@?]+@[^?]+[?]subject=.+&body=.+")
+        for lang in ("es", "en"):
+            pdf = f"cv/adrian-sanchis-{lang}.pdf"
+            self.assertGreaterEqual(sum(a.get("href") == pdf and "download" in a for a in links), 2)
+            self.assertTrue((ROOT / pdf).read_bytes().startswith(b"%PDF-"))
 
     def test_assets_and_images(self):
         for tag, attrs in self.tags:
@@ -59,7 +76,7 @@ class Portfolio(unittest.TestCase):
                 self.assertIn("alt", attrs)
             for attr in ("src", "href"):
                 path = attrs.get(attr, "")
-                if path and not path.startswith(("#", "https://")):
+                if path and not path.startswith(("#", "https://", "mailto:")):
                     self.assertTrue((ROOT / path).is_file(), path)
         for name in ("api.svg", "icon.svg"):
             self.assertTrue(ElementTree.parse(ROOT / name).getroot().tag.endswith("svg"))

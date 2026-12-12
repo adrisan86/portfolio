@@ -3,7 +3,7 @@
 document.documentElement.classList.remove("static");
 const pages = Array.from(document.querySelectorAll("[data-lang]"));
 const compact = window.matchMedia("(max-width: 59rem)");
-const printState = new Map();
+
 
 function closeMenu(page) {
   page.querySelector(".menu").setAttribute("aria-expanded", "false");
@@ -29,9 +29,9 @@ for (const page of pages) {
   const nav = page.querySelector("nav");
   const filters = page.querySelector(".filters");
   const switcher = page.querySelector("[data-switch]");
-  const print = page.querySelector(".print");
-  menu.hidden = filters.hidden = print.hidden = false;
-  print.addEventListener("click", () => window.print());
+
+  menu.hidden = filters.hidden = false;
+
   menu.addEventListener("click", () => {
     menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
   });
@@ -76,27 +76,35 @@ for (const page of pages) {
     document.querySelector(".lang:not([hidden]) [data-switch]").focus({ preventScroll: true });
   });
 
-  for (const button of filters.querySelectorAll("button")) {
-    button.addEventListener("click", () => {
-      const category = button.dataset.filter;
-      for (const peer of filters.querySelectorAll("button")) {
-        peer.setAttribute("aria-pressed", String(peer === button));
-      }
-      for (const card of page.querySelectorAll(".card")) {
-        card.hidden = category !== "show" && card.dataset.category !== category;
-      }
-    });
-  }
 }
 activateLanguage();
 window.addEventListener("hashchange", activateLanguage);
-window.addEventListener("beforeprint", () => {
-  for (const role of document.querySelectorAll(".role")) {
-    if (!printState.has(role)) printState.set(role, role.open);
-    role.open = true;
+
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
+for (const diagram of document.querySelectorAll(".diagram")) {
+  const es = diagram.closest("[data-lang]").dataset.lang === "es";
+  const art = document.createElement("div");
+  art.className = "hero-art";
+  const toggle = document.createElement("button");
+  toggle.className = "motion-toggle";
+  toggle.type = "button";
+  diagram.replaceWith(art);
+  art.append(diagram, toggle);
+  let paused = motion.matches;
+  function renderMotion() {
+    diagram.src = paused ? "api.svg#still" : "api.svg";
+    toggle.textContent = paused ? "▶" : "Ⅱ";
+    toggle.setAttribute("aria-label", paused
+      ? (es ? "Reproducir animación" : "Play animation")
+      : (es ? "Pausar animación" : "Pause animation"));
   }
-});
-window.addEventListener("afterprint", () => {
-  for (const [role, open] of printState) role.open = open;
-  printState.clear();
-});
+  toggle.addEventListener("click", () => {
+    paused = !paused;
+    renderMotion();
+  });
+  motion.addEventListener("change", () => {
+    paused = motion.matches;
+    renderMotion();
+  });
+  renderMotion();
+}
