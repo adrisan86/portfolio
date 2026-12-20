@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Adrián Sanchis</title>
-  <path d="M8 33V17a9 9 0 0 1 18 0v14a7 7 0 0 0 14 0V15" fill="none" stroke="#116960" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="8" cy="34" r="6.8" fill="#152f30"/>
-  <circle cx="40" cy="14" r="6.8" fill="#ed795d"/>
+  <title>Sanchis Digital Engineering</title>
+  <rect width="48" height="48" rx="12" fill="#11161d" stroke="#243040" stroke-width="1.5"/>
+  <path d="M11 33V19a7 7 0 0 1 14 0v10a7 7 0 0 0 14 0V15" fill="none" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="11" cy="33" r="4.2" fill="#f3f6fa"/>
+  <circle cx="39" cy="15" r="4.2" fill="#f59e0b"/>
 </svg>

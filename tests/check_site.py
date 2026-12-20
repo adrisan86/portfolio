@@ -45,8 +45,9 @@ class Portfolio(unittest.TestCase):
     def test_language_parity(self):
         suffixes = lambda lang: {i[3:] for i in self.ids if i.startswith(lang + "-")}
         self.assertEqual(suffixes("es"), suffixes("en"))
-        self.assertTrue({"cases", "projects", "sabadell", "santander", "experience",
-                         "contact", "homelab"}.issubset(suffixes("es")))
+        self.assertTrue({"services", "vertical", "cases", "projects", "sabadell", "santander",
+                         "experience", "contact", "homelab", "faq"}.issubset(suffixes("es")))
+        self.assertTrue((ROOT / "404.html").is_file())
         self.assertEqual([a["data-lang"] for _, a in self.tags if "data-lang" in a], ["es", "en"])
 
     def test_projects_and_filters(self):

@@ -17,7 +17,7 @@ function activateLanguage() {
     page.hidden = page.dataset.lang !== lang;
   }
   document.documentElement.lang = lang;
-  document.title = "Adrián Sanchis · " + (lang === "en" ? "API design & integrations" : "Diseño de APIs e integraciones");
+  document.title = "Sanchis Digital Engineering · " + (lang === "en" ? "Custom software, APIs & automation" : "Software a medida, APIs y automatización");
   const target = document.getElementById(id);
   if (!target || target.closest(".lang[hidden]")) return;
   if (target.matches("details")) target.open = true;

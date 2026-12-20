@@ -29,7 +29,8 @@
 
     const dialog = el("dialog", "ux-dialog");
     dialog.id = page.dataset.lang + "-write";
-    const title = el("h2", "ux-title", es ? "Hablemos" : "Let’s talk");
+    dialog.setAttribute("closedby", "any");
+    const title = el("h2", "ux-title", es ? "Hablemos de tu proyecto" : "Let’s discuss your project");
     title.id = dialog.id + "-title";
     dialog.setAttribute("aria-labelledby", title.id);
     const close = el("button", "ux-close");
@@ -37,8 +38,8 @@
     close.append(icon("close"));
     close.addEventListener("click", () => dialog.close());
     dialog.append(close, title, el("p", "ux-note", es
-      ? "¿Tienes un proyecto en mente o una oportunidad de trabajo? Cuéntame un poco más."
-      : "Have a project or a role in mind? I’d love to hear about it."));
+      ? "Cuéntame qué proceso manual, integración API o desarrollo a medida quieres resolver."
+      : "Tell me which manual workflow, API integration or custom build you want to solve."));
     if (email) {
       const link = el("a", "ux-channel ux-email", es ? "Escríbeme un correo" : "Send me an email");
       const address = new URL(email.href);

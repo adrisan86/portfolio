@@ -1,127 +1,788 @@
 <!DOCTYPE html>
+<html class="static" lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="referrer" content="no-referrer"/>
+  <meta name="theme-color" content="#090c10"/>
+  <meta name="description" content="Sanchis Digital Engineering · Consultoría de ingeniería de software, integraciones API, automatización con n8n e IA aplicada en Valencia. Por Adrián Sanchis."/>
+  <meta property="og:title" content="Sanchis Digital Engineering · Software a medida, APIs y automatización"/>
+  <meta property="og:description" content="Conectamos herramientas, diseñamos contratos API y construimos software a medida. Primer vertical práctico: alquiler vacacional."/>
+  <meta property="og:type" content="website"/>
+  <link rel="icon" href="icon.svg" type="image/svg+xml"/>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin=""/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="editorial.css"/>
+  <link rel="stylesheet" href="sections.css"/>
+  <link rel="stylesheet" href="ux.css"/>
+  <script defer="" src="app.js"></script>
+  <script defer="" src="sections.js"></script>
+  <script defer="" src="ux.js"></script>
+  <title>Sanchis Digital Engineering · Software a medida, APIs y automatización</title>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"></path></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"></path></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10q0 4-7 12Q5 14 5 10a7 7 0 1 1 14 0M14.4 10a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 1 1 4.8 0"></path></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"></path></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"></path></symbol>
+  <symbol id="i-job" viewBox="0 0 24 24"><path d="M3 6h18v14H3zM8 6V3h8v3M3 12q9 3 18 0M12 12v3"></path></symbol>
+  <symbol id="i-ritmo" viewBox="0 0 24 24"><path d="M3 9v6M7 5v14M12 2v20M17 7v10M21 10v4"></path></symbol>
+  <symbol id="i-desk" viewBox="0 0 24 24"><path d="M5 9V3h6v6zM14 14h6v6h-6zM8 9v4q0 4 4 4h2M16 5h3v3"></path></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 5M4 5v6h6M12 8v5l3 2"></path></symbol>
+  <symbol id="i-cesta" viewBox="0 0 24 24"><path d="M2 9h20l-3 11H5zM6 9l4-6M18 9l-4-6M10 13v3M14 13v3"></path></symbol>
+  <symbol id="i-absolute" viewBox="0 0 24 24"><path d="M9 17V5l11-2v12M9 17a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0M20 15a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0"></path></symbol>
+  <symbol id="i-cad" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10"></path></symbol>
+  <symbol id="i-survival" viewBox="0 0 24 24"><path d="M2 5l6-3 8 3 6-3v17l-6 3-8-3-6 3zM8 2v17M16 5v17"></path></symbol>
+  <symbol id="i-kanvas" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM8 7v7M12 7v4M16 7v10"></path></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><path d="M3 12h4l3-6 4 12 3-6h4"></path></symbol>
+</defs></svg>
 
-<html class="static" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="no-referrer" name="referrer"/>
-<meta content="Adrián Sanchis. Diseño de APIs en banca, certificación de integraciones en SaaS y proyectos de automatización con n8n." name="description"/>
-<meta content="Adrián Sanchis · Diseño de APIs e integraciones" property="og:title"/>
-<meta content="Casos de trabajo en banca y SaaS, proyectos con código público y trayectoria profesional." property="og:description"/>
-<meta content="website" property="og:type"/>
-<link href="icon.svg" rel="icon" type="image/svg+xml"/>
-<link as="font" crossorigin="" href="fonts/dm-sans.woff2" rel="preload" type="font/woff2"/>
-<link href="style.css" rel="stylesheet"/>
-<script defer="" src="app.js"></script><title>Adrián Sanchis · Diseño de APIs e integraciones</title>
-<link href="editorial.css" rel="stylesheet"/><link href="sections.css" rel="stylesheet"/><script defer="" src="sections.js"></script><link href="ux.css" rel="stylesheet"/><script defer="" src="ux.js"></script></head><body>
-<svg aria-hidden="true" class="symbols" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-arrow" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></symbol><symbol id="i-open" viewbox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></symbol><symbol id="i-up" viewbox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"></path></symbol><symbol id="i-globe" viewbox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18 M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></symbol><symbol id="i-pin" viewbox="0 0 24 24"><path d="M19 10q0 4-7 12Q5 14 5 10a7 7 0 1 1 14 0M14.4 10a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 1 1 4.8 0"></path></symbol><symbol id="i-menu" viewbox="0 0 24 24"><path d="M3 7h18M3 17h18"></path></symbol><symbol id="i-close" viewbox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"></path></symbol><symbol id="i-printer" viewbox="0 0 24 24"><path d="M6 9V3h12v6M6 17H2v-6a2 2 0 0 1 2-2h16q2 0 2 2v6h-4M6 14h12v7H6zM18 12h1"></path></symbol><symbol id="i-job" viewbox="0 0 24 24"><path d="M3 6h18v14H3zM8 6V3h8v3M3 12q9 3 18 0M12 12v3"></path></symbol><symbol id="i-ritmo" viewbox="0 0 24 24"><path d="M3 9v6M7 5v14M12 2v20M17 7v10M21 10v4"></path></symbol><symbol id="i-desk" viewbox="0 0 24 24"><path d="M5 9V3h6v6zM14 14h6v6h-6zM8 9v4q0 4 4 4h2M16 5h3v3"></path></symbol><symbol id="i-replay" viewbox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 5M4 5v6h6M12 8v5l3 2"></path></symbol><symbol id="i-cesta" viewbox="0 0 24 24"><path d="M2 9h20l-3 11H5zM6 9l4-6M18 9l-4-6M10 13v3M14 13v3"></path></symbol><symbol id="i-absolute" viewbox="0 0 24 24"><path d="M9 17V5l11-2v12M9 17a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0M20 15a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0"></path></symbol><symbol id="i-cad" viewbox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10"></path></symbol><symbol id="i-survival" viewbox="0 0 24 24"><path d="M2 5l6-3 8 3 6-3v17l-6 3-8-3-6 3zM8 2v17M16 5v17"></path></symbol><symbol id="i-kanvas" viewbox="0 0 24 24"><path d="M3 3h18v18H3zM8 7v7M12 7v4M16 7v10"></path></symbol><symbol id="i-monitor" viewbox="0 0 24 24"><path d="M3 12h4l3-6 4 12 3-6h4"></path></symbol></defs></svg><div class="lang" data-lang="es" lang="es">
-<header class="mast" id="es-top"><a class="skip" href="#es-start">Saltar al contenido</a><div class="wrap bar">
-<a class="brand" href="#es-start"><img alt="" height="38" src="icon.svg" width="38"/>Adrián Sanchis</a>
-<div class="tools">
-<a aria-label="EN · Switch to English" class="language" data-switch="en" href="#en-start" hreflang="en" lang="en"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-globe"></use></svg>EN</a>
-<a class="contact-link" href="#es-contact" aria-label="Contáctame"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" width="20" height="20"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span class="ux-contact-label">Contáctame</span></a>
-<button aria-controls="es-nav" aria-expanded="false" aria-label="Menú" class="menu" hidden="" type="button"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-close"></use></svg></button>
-</div>
-<nav aria-label="Navegación principal" id="es-nav"><a href="#es-cases">Casos</a><a href="#es-projects">Proyectos</a><a href="#es-experience">Experiencia</a><a href="#es-homelab">Homelab</a><a class="contact-mobile" href="#es-contact">Contacto</a></nav>
-</div></header>
+<!-- ===================== ESPAÑOL ===================== -->
+<div class="lang" data-lang="es" lang="es">
+<header class="mast" id="es-top">
+  <a class="skip" href="#es-start">Saltar al contenido</a>
+  <div class="wrap bar">
+    <a class="brand" href="#es-start">
+      <img alt="" height="36" src="icon.svg" width="36"/>
+      <span class="brand-stack">
+        <span>Sanchis Digital Engineering</span>
+        <span class="brand-sub">Por Adrián Sanchis · Valencia</span>
+      </span>
+    </a>
+    <div class="tools">
+      <a aria-label="EN · Switch to English" class="language" data-switch="en" href="#en-start" hreflang="en" lang="en"><svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-globe"></use></svg>EN</a>
+      <a class="contact-link" href="#es-contact" aria-label="Hablemos"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span class="ux-contact-label">Hablemos</span></a>
+      <button aria-controls="es-nav" aria-expanded="false" aria-label="Menú" class="menu" hidden="" type="button"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-close"></use></svg></button>
+    </div>
+    <nav aria-label="Navegación principal" id="es-nav">
+      <a href="#es-services">Servicios</a>
+      <a href="#es-vertical">Alquiler vacacional</a>
+      <a href="#es-cases">Cómo trabajo</a>
+      <a href="#es-projects">Proyectos</a>
+      <a href="#es-experience">Trayectoria</a>
+      <a href="#es-faq">FAQ</a>
+      <a class="contact-mobile" href="#es-contact">Contacto</a>
+    </nav>
+  </div>
+</header>
+
 <main class="wrap" id="es-start" tabindex="-1">
-<section class="hero"><div>
-<p class="location"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-pin"></use></svg> Valencia, España</p>
-<h1>Diseño de APIs <span>e integraciones.</span></h1>
-<p class="lede"><span><strong>Soy Adrián.</strong> Me gusta sentarme con quienes van a usar una API, entender qué necesitan y diseñarla con ellos. He trabajado en banca y en software de alquiler vacacional, acompañando a los equipos hasta que todo funciona en producción.</span></p>
-<div class="actions">
-<a class="button" href="#es-cases">Ver casos <svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-arrow"></use></svg></a>
-<a class="plain" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn <svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a>
-</div><div class="quick"><a class="download" download="" href="cv/adrian-sanchis-es.pdf"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Descargar mi CV</a><a data-contact="" href="#es-contact">Contáctame</a></div></div>
-<img alt="La web consulta una reserva con GET y la API responde con el código 200 OK." class="diagram" fetchpriority="high" height="476" src="api.svg" width="600"/>
-</section>
-<section aria-labelledby="es-cases-title" class="section portfolio-cases" id="es-cases"><header class="section-head"><p class="kicker">Casos</p><h2 id="es-cases-title">De los requisitos <em>a producción</em></h2><p>Un equipo quiere que su chatbot consulte una reserva. Antes de escribir código, hay una pregunta que cambia todo el diseño. ¿Qué datos puede ver la persona que está al otro lado?</p></header>
-<div class="flow-feature"><fieldset class="flow-map"><legend>Etapas de una integración</legend><input aria-controls="es-api-map-detail-0" checked="" class="flow-choice" id="es-api-map-0" name="es-api-map" type="radio"/>
-<input aria-controls="es-api-map-detail-1" class="flow-choice" id="es-api-map-1" name="es-api-map" type="radio"/>
-<input aria-controls="es-api-map-detail-2" class="flow-choice" id="es-api-map-2" name="es-api-map" type="radio"/>
-<input aria-controls="es-api-map-detail-3" class="flow-choice" id="es-api-map-3" name="es-api-map" type="radio"/>
-<div class="flow-nodes"><label class="flow-node" for="es-api-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Requisitos</span></label><label class="flow-node" for="es-api-map-1"><span aria-hidden="true" class="flow-number">02</span><span>Contrato API</span></label><label class="flow-node" for="es-api-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Validación</span></label><label class="flow-node" for="es-api-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Producción</span></label></div>
-<div aria-live="polite" class="flow-panels"><div class="flow-panel" id="es-api-map-detail-0"><p class="flow-eyebrow">Paso 1 / 4</p><p class="flow-title"><strong>Acordar qué puede consultar el chatbot</strong></p><p>Primero separo dos acciones. Consultar la fecha de llegada es una cosa. Cambiar una reserva es otra y exige permisos distintos.</p></div><div class="flow-panel" id="es-api-map-detail-1"><p class="flow-eyebrow">Paso 2 / 4</p><p class="flow-title"><strong>Dejar claras las respuestas</strong></p><p>Escribo en OpenAPI qué identificador necesita la consulta, qué devuelve y cómo distinguir una reserva inexistente de un problema de acceso.</p></div><div class="flow-panel" id="es-api-map-detail-2"><p class="flow-eyebrow">Paso 3 / 4</p><p class="flow-title"><strong>Probar juntos los casos difíciles</strong></p><p>Le pido al equipo que pruebe una reserva válida, una cancelada y otra sin permisos. Revisamos qué mensaje recibe el viajero en cada caso.</p></div><div class="flow-panel" id="es-api-map-detail-3"><p class="flow-eyebrow">Paso 4 / 4</p><p class="flow-title"><strong>Acompañar el lanzamiento</strong></p><p>Acordamos quién atiende las primeras incidencias y qué identificador permite seguir una consulta en los registros sin copiar datos del viajero.</p></div></div></fieldset></div>
-<div class="workstories"><article class="story" id="es-certification"><p class="kicker">Avantio</p><h3>¿Cómo probamos una integración?</h3><p>Un compañero y yo propusimos dos formas de validar lo que veía el usuario en la web del partner. Para los casos sencillos bastaba una grabación guiada. En los complejos, probábamos el recorrido juntos en el entorno de pruebas. Solo consultábamos los logs si había un problema con la API.</p><details class="case-entry" id="es-chatbot"><summary><span class="case-meta">Leer el caso</span><strong>De «queremos un chatbot» a un plan de integración</strong></summary><div class="case-copy"><p>Varios clientes externos querían usar nuestra API para crear chatbots o conectar sus centros de atención. El punto de partida era lo que el usuario necesitaba resolver, no una lista de endpoints.</p><p>Lideré varios de esos proyectos de integración. Guié a los partners para identificar qué datos necesitaban, qué llamadas usar, cómo validar los escenarios y cuándo pasar a producción.</p><p>El partner construía su solución; mi trabajo era darle un recorrido técnico claro y validar que la integración con nuestra API funcionara como estaba previsto.</p></div></details><details class="case-entry" id="es-errors"><summary><span class="case-meta">Leer el caso</span><strong>Qué hacer cuando un error no ayuda al cliente</strong></summary><div class="case-copy"><p>Algunos partners recibían mensajes genéricos que no les permitían distinguir un problema de acceso de otro tipo de fallo. Soporte acababa escalando preguntas que se repetían.</p><p>Creé una herramienta interna de análisis para relacionar dudas de partners, el seguimiento de integraciones y los casos repetidos. Usé esos patrones para proponer a Producto e Ingeniería respuestas de error más claras y mejoras en la documentación.</p><p>Las incidencias recurrentes se convirtieron en cambios concretos que podíamos discutir con Producto, y Soporte tuvo mejores referencias para resolver dudas habituales.</p></div></details></article>
-<article class="story" id="es-caixabank"><p class="kicker">NTT DATA</p><h3>¿Qué pasa cuando falla una consulta?</h3><p>En banca aprendí que un error también forma parte del contrato. En CaixaBank trabajaba con negocio y desarrollo para que ambos supieran qué responder cuando faltaba un dato o una operación no era posible.</p><details class="case-entry" id="es-sabadell"><summary><span class="case-meta">Banco Sabadell</span><strong>Servicios REST y procesos batch</strong></summary><div class="case-copy"><p>En Banco Sabadell trabajé con servicios REST y procesos batch para intercambiar y procesar datos. Optimicé consultas SQL en Oracle y colaboré con QA en la validación.</p></div></details><details class="case-entry" id="es-santander"><summary><span class="case-meta">Santander</span><strong>Microservicios para pagos</strong></summary><div class="case-copy"><p>En Santander trabajé en microservicios de pagos con Java y Spring Boot, persistencia en PostgreSQL y validación de APIs con Postman en desarrollo y preproducción.</p></div></details></article>
-</div></section>
-<section class="section projects" id="es-projects"><header class="section-head"><p class="kicker">Código y prototipos</p><h2>Proyectos <em>propios</em></h2></header><div aria-label="Filtrar proyectos" class="filters" hidden="" role="group"><button aria-pressed="false" data-filter="integration" type="button">Integraciones e IA</button><button aria-pressed="false" data-filter="apps" type="button">Aplicaciones</button><button aria-pressed="false" data-filter="infra" type="button">Infraestructura</button></div><div class="cards"><article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-desk"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>Integration Desk</h3><p>Clasifica consultas de partners y prepara borradores para revisión en n8n o Node.js.</p><details class="case" id="es-webhooks"><summary aria-label="Detalles · Integration Desk">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Cuando una entrega falla, hace falta saber qué ocurrió y si merece la pena reintentar, antes de tocar nada.</p><p>En Integration Desk usé ejemplos sintéticos para clasificar incidencias de integración y preparar borradores. Replay Check muestra cómo organizar la evidencia de una entrega, valorar un reintento y dejar una nota para revisión.</p><p>Los ejemplos públicos son ficticios y el flujo de demostración no envía mensajes ni reintenta entregas automáticamente.</p></div></details><div class="card-links"><a aria-label="GitHub · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a aria-label="OpenAPI · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk/blob/main/openapi.json">OpenAPI<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-job"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>JobNavigator Community</h3><p>Adaptación de JobNavigator de vesaias para gestionar candidaturas y documentos.</p><details class="case" id="es-jobnavigator"><summary aria-label="Detalles · JobNavigator Community">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Adapté el tablero y las fichas de <a href="https://github.com/vesaias/jobnavigator">JobNavigator de vesaias</a>.</p><p>Guardar ofertas era fácil; recordar qué había enviado, qué cerraba pronto y qué contar si me llamaban era el problema.</p><p>Organicé el tablero por etapas, con prioridad visible, fechas de cierre cuando están publicadas y una ficha por candidatura. Separé los CV base, reutilizables por idioma, de las cartas adaptadas al puesto.</p><p>La búsqueda puede preparar ofertas para revisión. La decisión de enviar y la revisión final siguen siendo mías.</p></div></details><div class="card-links"><a aria-label="GitHub · JobNavigator Community" class="project-link" href="https://github.com/adrisan86/jobnavigator-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-replay"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>Replay Check · n8n</h3><p>Determina cuándo merece la pena reintentar un webhook fallido.</p><details class="case"><summary aria-label="Detalles · Replay Check · n8n">Detalles<i aria-hidden="true" class="toggle"></i></summary><p>Demostración con datos ficticios: permite explicar qué ocurrió con una entrega, distinguir qué merece un reintento y dejar un rastro comprensible antes de que alguien actúe.</p></details><div class="card-links"><span class="note">Proyecto privado</span></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-ritmo"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Ritmo</h3><p>Reproductor web para tu propia biblioteca.</p><details class="case" id="es-audio"><summary aria-label="Detalles · Ritmo">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>En Ritmo, el reto era que una biblioteca propia fuera cómoda de explorar desde el móvil. Organicé la navegación alrededor de colecciones y mantuve la edición pública separada de cualquier biblioteca personal.</p><p>En Absolute Ear, el reto era practicar sin subir partituras. Reuní herramientas como un afinador, un piano y lectura local de MusicXML, con una partitura sintética para probar.</p><p>En ambos proyectos, cuidar dónde viven los datos era parte del diseño, no un ajuste posterior.</p></div></details><div class="card-links"><a aria-label="GitHub · Ritmo" class="project-link" href="https://github.com/adrisan86/ritmo-player">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cesta"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Smart Grocery Basket</h3><p>Calcula cuándo compensa ir a otra tienda.</p><details class="case" id="es-basket"><summary aria-label="Detalles · Smart Grocery Basket">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>La cesta de ejemplo cuesta 6,79 € en una tienda y 6,47 € si visitas tres. Ese ahorro de 32 céntimos depende de lo que cueste desplazarse.</p><p>Programé la comparación en céntimos y probé las 255 selecciones posibles del catálogo. Si dos opciones cuestan lo mismo, gana la de menos paradas.</p><p>Con un coste de 10 céntimos por parada extra, la mejor opción son dos tiendas. El total queda en 6,63 € con el desplazamiento incluido.</p></div></details><div class="card-links"><a aria-label="GitHub · Smart Grocery Basket" class="project-link" href="https://github.com/adrisan86/smart-grocery-basket">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a aria-label="Probar · Smart Grocery Basket" class="project-link" href="https://adrisan86.github.io/smart-grocery-basket/">Probar<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-absolute"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Absolute Ear</h3><p>Entrenamiento auditivo desde el navegador.</p><details class="case"><summary aria-label="Detalles · Absolute Ear">Detalles<i aria-hidden="true" class="toggle"></i></summary><p>La edición pública incluye afinador, piano y lectura local de MusicXML. Puedes probarla con una partitura sintética sin subir archivos a ningún servidor.</p></details><div class="card-links"><a aria-label="GitHub · Absolute Ear" class="project-link" href="https://github.com/adrisan86/absolute-ear-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cad"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Image to CAD Community</h3><p>De una referencia visual a un diseño editable.</p><details class="case" id="es-cad"><summary aria-label="Detalles · Image to CAD Community">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Quería poder usar una imagen como referencia sin quedarme atrapado en un archivo final difícil de modificar.</p><p>Image to CAD extrae un contorno SVG para seguir editando en FreeCAD. En mi entorno privado también probé un recorrido a través de MCP para crear un sólido sencillo, cambiar una medida y volver a abrir el proyecto para verificar el resultado.</p><p>La comprobación de cotas, tolerancias y preparación de impresión sigue siendo manual. El diagrama del homelab explica dónde está cada paso.</p></div></details><div class="card-links"><a aria-label="GitHub · Image to CAD Community" class="project-link" href="https://github.com/adrisan86/image-to-cad-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-survival"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Survival Station</h3><p>Una biblioteca personal que funciona sin Internet.</p><details class="case"><summary aria-label="Detalles · Survival Station">Detalles<i aria-hidden="true" class="toggle"></i></summary><p>Portal local con mapas, guías y referencias consultables sin conexión. Prioriza que los materiales sigan siendo útiles cuando se pierde la conectividad.</p></details><div class="card-links"><span class="note">Proyecto privado</span></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-kanvas"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Kanvas</h3><p>Control de cambios con una aprobación clara.</p><details class="case" id="es-operations"><summary aria-label="Detalles · Kanvas">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Tres proyectos propios abordan problemas distintos: perder Internet, desplegar un cambio sin revisarlo y no saber de un vistazo qué servicio necesita atención.</p><p>Survival Station reúne mapas y referencias para uso sin conexión. Kanvas separa preparación, revisión y despliegue. Pi Monitor reúne señales como temperatura, almacenamiento y disponibilidad en una misma vista.</p><p>La idea común: saber qué está pasando y qué acción toca, incluso si falta una conexión o un cambio no ha salido bien.</p></div></details><div class="card-links"><span class="note">Proyecto privado</span></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-monitor"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Pi Monitor</h3><p>Una vista operativa de un laboratorio casero.</p><details class="case"><summary aria-label="Detalles · Pi Monitor">Detalles<i aria-hidden="true" class="toggle"></i></summary><p>Reúne señales de disponibilidad, temperatura, uso de almacenamiento y estado de servicios. El objetivo es que un problema pueda investigarse sin abrir varias herramientas.</p></details><div class="card-links"><span class="note">Proyecto privado</span></div></div></article>
-</div></section>
-<aside class="mid"><div><h2>¿Buscas a alguien <em>para tu equipo?</em></h2><p>Te dejo mi currículum. Si te encaja mi perfil, me encantará conocer el proyecto.</p></div><div class="quick"><a class="download" download="" href="cv/adrian-sanchis-es.pdf"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Descargar mi CV</a><a data-contact="" href="#es-contact">Contáctame</a></div></aside><section class="section experience" id="es-experience"><header class="section-head"><p class="kicker">Mi recorrido</p><h2>Trayectoria <em>profesional</em></h2></header><div class="timeline"><details class="role" open=""><summary><span class="date">2026</span><span><strong>Avantio</strong><span class="role-name">Technical Integration Manager</span><span class="role-lead">Integraciones de partners en un SaaS de alquiler vacacional.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Acompañé a equipos que querían conectar chatbots y centros de atención con la API de reservas.</li><li>Trabajé con Producto y Soporte para aclarar errores y automaticé tareas repetitivas con n8n.</li></ul></details><details class="role"><summary><span class="date">2024–2026</span><span><strong>NTT DATA · CaixaBank</strong><span class="role-name">Consultor de software / diseño de APIs</span><span class="role-lead">Análisis funcional y contratos API-first en banca.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Recogía requisitos funcionales y los convertía en contratos OpenAPI/Swagger y YAML en un entorno MuleSoft, de acuerdo con arquitectura y desarrollo.</li><li>Especificaba payloads y respuestas de error y elaboraba documentación LLD y UML. Apoyaba la validación y la entrega en distintos entornos.</li></ul></details><details class="role"><summary><span class="date">2023–2024</span><span><strong>NTT DATA · Banco Sabadell</strong><span class="role-name">Consultor de software</span><span class="role-lead">Servicios REST, Oracle y procesos batch.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Implementé servicios REST y procesos batch para intercambiar y procesar datos entre sistemas. Optimicé consultas SQL en Oracle y colaboré con QA en la validación.</li></ul></details><details class="role"><summary><span class="date">2022–2023</span><span><strong>NTT DATA · Santander</strong><span class="role-name">Consultor de software</span><span class="role-lead">Microservicios para servicios de pagos.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Desarrollé microservicios REST con Java y Spring Boot, integré PostgreSQL y validé APIs con Postman en desarrollo y preproducción.</li></ul></details></div></section>
-<section class="section background"><h2>Formación <em>y herramientas</em></h2><p class="degree">Grado en Ingeniería Electrónica de Telecomunicación · Universitat de València · 2018–2022</p><ul><li><strong>Integraciones</strong>REST, OpenAPI/Swagger, YAML, OAuth/autenticación, webhooks y Postman.</li><li><strong>Ingeniería</strong>Java, Spring Boot, SQL, Oracle, PostgreSQL, JUnit y Mockito.</li><li><strong>Entrega</strong>Jira, Scrum/Kanban, documentación técnica, certificación y UAT.</li><li><strong>Idiomas</strong>Español nativo e inglés profesional.</li></ul></section>
-<section aria-labelledby="es-homelab-title" class="section lab-case" id="es-homelab">
-<header class="section-head"><p class="kicker">Homelab</p><h2 id="es-homelab-title">Del boceto <em>a la impresión 3D</em></h2><p>Quería fijar la luz trasera de mi bici justo debajo del sillín. Como el tubo que sostiene el sillín cambia de grosor según la bici, diseñé el soporte en tres tamaños.</p><div aria-label="mm" class="sizes"><span>Ø 27,2</span><span>Ø 31,6</span><span>Ø 34,9</span> mm</div></header>
-<figure class="lab-figure"><fieldset class="flow-map"><legend>Del encargo a la pieza</legend><input aria-controls="es-cad-map-detail-0" checked="" class="flow-choice" id="es-cad-map-0" name="es-cad-map" type="radio"/>
-<input aria-controls="es-cad-map-detail-1" class="flow-choice" id="es-cad-map-1" name="es-cad-map" type="radio"/>
-<input aria-controls="es-cad-map-detail-2" class="flow-choice" id="es-cad-map-2" name="es-cad-map" type="radio"/>
-<input aria-controls="es-cad-map-detail-3" class="flow-choice" id="es-cad-map-3" name="es-cad-map" type="radio"/>
-<div class="flow-nodes"><label class="flow-node" for="es-cad-map-0"><span aria-hidden="true" class="flow-number">01</span><span>La medida</span></label><label class="flow-node" for="es-cad-map-1"><span aria-hidden="true" class="flow-number">02</span><span>El boceto</span></label><label class="flow-node" for="es-cad-map-2"><span aria-hidden="true" class="flow-number">03</span><span>El modelo</span></label><label class="flow-node" for="es-cad-map-3"><span aria-hidden="true" class="flow-number">04</span><span>La impresión</span></label></div>
-<div aria-live="polite" class="flow-panels"><div class="flow-panel" id="es-cad-map-detail-0"><p class="flow-eyebrow">Paso 1 / 4</p><p class="flow-title"><strong>Empezar por la bici</strong></p><p>Primero mido el diámetro del tubo del sillín. Si mide 31,6 mm, elijo el soporte de 31,6 mm para que la curva encaje bien.</p></div><div class="flow-panel" id="es-cad-map-detail-1"><p class="flow-eyebrow">Paso 2 / 4</p><p class="flow-title"><strong>Dejar sitio para las bridas</strong></p><p>El soporte tiene forma de L. Una cara se apoya en el tubo y la otra sostiene la luz Wurkkos HD03. Las bridas permiten montarlo sin perforar la bici.</p></div><div class="flow-panel" id="es-cad-map-detail-2"><p class="flow-eyebrow">Paso 3 / 4</p><p class="flow-title"><strong>Conservar el diseño editable</strong></p><p>En FreeCAD puedo cambiar la curva de apoyo sin redibujar el resto. Uso mi servidor para preparar geometrías y reviso el resultado en el ordenador.</p></div><div class="flow-panel" id="es-cad-map-detail-3"><p class="flow-eyebrow">Paso 4 / 4</p><p class="flow-title"><strong>Comprobar el ajuste</strong></p><p>Guardo cada variante en STL. Antes de usarla en ruta comprobaría que la luz queda visible y que el soporte no gira ni roza la rueda.</p></div></div></fieldset>
-</figure>
+  <section class="hero">
+    <div>
+      <div class="eyebrow-row">
+        <p class="location"><svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-pin"></use></svg>Valencia, España</p>
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>Consultoría técnica · Marca provisional</p>
+      </div>
+      <h1>Software a medida, integraciones API <span>y automatización.</span></h1>
+      <p class="lede"><strong>Soy Adrián Sanchis.</strong> Ayudo a empresas a conectar sus herramientas, eliminar tareas manuales y construir software fiable con contratos claros. Empezamos por una mejora concreta —como enrutar una solicitud al responsable adecuado y avisar si sigue pendiente tras 24 horas— y la acompañamos hasta producción.</p>
+      <div class="actions">
+        <a class="button" data-contact="" href="#es-contact">Solicitar diagnóstico <svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-arrow"></use></svg></a>
+        <a class="plain" href="#es-vertical">Ver vertical vacacional <svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-arrow"></use></svg></a>
+      </div>
+      <div class="quick">
+        <a class="download" download="" href="cv/adrian-sanchis-es.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Descargar CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn <svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+        <a href="https://github.com/adrisan86">GitHub <svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+      </div>
+    </div>
+    <img alt="Diagrama de integración API entre Web, BFF o n8n y PMS con base de datos PostgreSQL." class="diagram" fetchpriority="high" height="440" src="api.svg" width="600"/>
+  </section>
 
-<a class="plain" href="https://github.com/adrisan86/image-to-cad-community">Ver el repositorio público Image to CAD<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a>
-</section>
-<section class="contact" id="es-contact"><div><p class="kicker">Contacto</p><h2>¿Lo <em>hablamos?</em></h2><p>Cuéntame qué estás construyendo y dónde te vendría bien una mano.</p></div><div class="actions"><a class="button" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a class="plain" href="https://github.com/adrisan86">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a class="mail" href="mailto:adrian.sanchisro24@gmail.com?subject=He%20visto%20tu%20portfolio&amp;body=Hola%2C%20Adri%C3%A1n.%20He%20visto%20tu%20curr%C3%ADculum%20en%20tu%20web%20y%20me%20gustar%C3%ADa%20hablar%20contigo%20sobre%E2%80%A6">Escríbeme un correo</a></div></section>
-</main><footer class="wrap footer"><span>Adrián Sanchis Rodríguez</span><a class="ux-up" aria-label="Volver al inicio" href="#es-top"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-up"></use></svg></a></footer></div><div class="lang" data-lang="en" lang="en">
-<header class="mast" id="en-top"><a class="skip" href="#en-start">Skip to content</a><div class="wrap bar">
-<a class="brand" href="#en-start"><img alt="" height="38" src="icon.svg" width="38"/>Adrián Sanchis</a>
-<div class="tools">
-<a aria-label="ES · Cambiar a español" class="language" data-switch="es" href="#es-start" hreflang="es" lang="es"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-globe"></use></svg>ES</a>
-<a class="contact-link" href="#en-contact" aria-label="Contact me"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" width="20" height="20"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span class="ux-contact-label">Contact me</span></a>
-<button aria-controls="en-nav" aria-expanded="false" aria-label="Menu" class="menu" hidden="" type="button"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-close"></use></svg></button>
+  <section aria-labelledby="es-services-title" class="section" id="es-services">
+    <header class="section-head">
+      <p class="kicker">Servicios</p>
+      <h2 id="es-services-title">Ingeniería práctica orientada a <em>resultados medibles</em></h2>
+      <p>Trabajo en varios sectores resolviendo cuellos de botella entre sistemas, formularios, bases de datos y atención al cliente. Sin cajas negras ni dependencias innecesarias.</p>
+    </header>
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="service-num">01 / INTEGRACIONES</span>
+        <h3>Integraciones API y contratos OpenAPI</h3>
+        <p>Diseño, conexión y certificación de APIs entre tu web, PMS, CRM o ERP. Permisos acotados por rol, gestión limpia de errores y pruebas conjuntas antes de pasar a producción.</p>
+        <ul class="service-tags"><li>REST / OpenAPI 3.1</li><li>Webhooks</li><li>OAuth / API Keys</li><li>Idempotencia</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">02 / AUTOMATIZACIÓN</span>
+        <h3>Automatización de procesos con n8n e IA</h3>
+        <p>Flujos trazables para clasificar solicitudes, asignarlas al responsable correcto, lanzar avisos tras 24 horas y preparar borradores con revisión humana antes de enviar nada al cliente.</p>
+        <ul class="service-tags"><li>n8n</li><li>Triaje de inbox</li><li>Alertas SLA</li><li>Revisión humana</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">03 / SOFTWARE A MEDIDA</span>
+        <h3>Desarrollo web, backend y datos</h3>
+        <p>Aplicaciones web rápidas, motores de reservas, paneles internos y APIs respaldadas por PostgreSQL con pruebas automatizadas, arquitectura mantenible y despliegues reproducibles.</p>
+        <ul class="service-tags"><li>Next.js / Node.js</li><li>Java / Spring Boot</li><li>PostgreSQL</li><li>Playwright</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">04 / ACOMPAÑAMIENTO</span>
+        <h3>Validación, documentación y evolutivos</h3>
+        <p>Documentación técnica clara, entorno de pruebas dedicado y acompañamiento durante la puesta en marcha para que tu equipo pueda operar el sistema sin fricción.</p>
+        <ul class="service-tags"><li>Staging aislado</li><li>Postman / Swagger</li><li>Auditoría</li><li>Soporte acotado</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="es-vertical-title" class="section" id="es-vertical">
+    <header class="section-head">
+      <p class="kicker">Primer vertical práctico</p>
+      <h2 id="es-vertical-title">Alquiler vacacional <em>y hospitalidad</em></h2>
+      <p>Tras trabajar en integraciones de partners en un SaaS de alquiler vacacional, he construido una demostración técnica completa para enseñar cómo conectar web directa, motor de reservas, PMS y atención al huésped.</p>
+    </header>
+    <div class="vertical-panel">
+      <div class="vertical-copy">
+        <span class="vertical-badge">Caso técnico privado · Linde Stays</span>
+        <h3>Web directa, PMS simulado en PostgreSQL y widget de chat independiente</h3>
+        <p><strong>Linde Stays</strong> es un entorno de demostración end-to-end construido con datos ficticios para validar arquitectura real sin depender de cuentas de terceros. Reproduce el ciclo completo de búsqueda, presupuesto, retención temporal anti-solapamiento, pago en sandbox y comunicación verificada con recepción.</p>
+        <p>El asistente de huéspedes vive en un módulo embebible separado (Shadow DOM + iframe aislado con BFF propio) pensado para integrarse en webs propias o WordPress sin exponer credenciales de API en el navegador.</p>
+        <p class="vertical-note">Demostración técnica privada con datos ficticios. Disponible para recorrer en directo durante una llamada de diagnóstico.</p>
+      </div>
+      <ul class="vertical-specs">
+        <li><strong>Motor de reservas y exclusión GiST</strong><span>PostgreSQL arbitra bloqueos, retenciones y confirmaciones concurrentes sin dobles reservas.</span></li>
+        <li><strong>API PMS documentada (OpenAPI 3.1)</strong><span>31 operaciones con claves separadas por rol (administración, reservas y chat), auditoría e idempotencia.</span></li>
+        <li><strong>Stripe Checkout opcional en sandbox</strong><span>Cumplimiento transaccional por webhook firmado, retorno por cookie HttpOnly y manejo de pagos tardíos.</span></li>
+        <li><strong>Widget de chat independiente</strong><span>Bilingüe (ES/EN), verificación de reserva, buzón en recepción y aislamiento estricto por CSP.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="es-cases-title" class="section portfolio-cases" id="es-cases">
+    <header class="section-head">
+      <p class="kicker">Cómo trabajo</p>
+      <h2 id="es-cases-title">De los requisitos <em>a producción</em></h2>
+      <p>Un equipo quiere que su asistente consulte una reserva o automatice un flujo crítico. Antes de escribir código, hay una pregunta que ordena todo el diseño: qué datos puede ver cada actor y qué ocurre cuando algo falla.</p>
+    </header>
+    <div class="flow-feature">
+      <fieldset class="flow-map">
+        <legend>Etapas de una integración</legend>
+        <input aria-controls="es-api-map-detail-0" checked="" class="flow-choice" id="es-api-map-0" name="es-api-map" type="radio"/>
+        <input aria-controls="es-api-map-detail-1" class="flow-choice" id="es-api-map-1" name="es-api-map" type="radio"/>
+        <input aria-controls="es-api-map-detail-2" class="flow-choice" id="es-api-map-2" name="es-api-map" type="radio"/>
+        <input aria-controls="es-api-map-detail-3" class="flow-choice" id="es-api-map-3" name="es-api-map" type="radio"/>
+        <div class="flow-nodes">
+          <label class="flow-node" for="es-api-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Requisitos</span></label>
+          <label class="flow-node" for="es-api-map-1"><span aria-hidden="true" class="flow-number">02</span><span>Contrato API</span></label>
+          <label class="flow-node" for="es-api-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Validación</span></label>
+          <label class="flow-node" for="es-api-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Producción</span></label>
+        </div>
+        <div aria-live="polite" class="flow-panels">
+          <div class="flow-panel" id="es-api-map-detail-0"><p class="flow-eyebrow">Paso 1 / 4</p><p class="flow-title"><strong>Acordar alcance y permisos</strong></p><p>Separamos operaciones desde el primer día. Consultar una fecha de llegada no exige los mismos permisos ni las mismas garantías que modificar una reserva.</p></div>
+          <div class="flow-panel" id="es-api-map-detail-1"><p class="flow-eyebrow">Paso 2 / 4</p><p class="flow-title"><strong>Dejar claras las respuestas</strong></p><p>Especifico en OpenAPI qué identificador necesita cada consulta, qué devuelve y cómo distinguir un recurso inexistente de un problema de acceso.</p></div>
+          <div class="flow-panel" id="es-api-map-detail-2"><p class="flow-eyebrow">Paso 3 / 4</p><p class="flow-title"><strong>Probar juntos los casos difíciles</strong></p><p>Validamos una reserva válida, una cancelada, un duplicado y una petición sin permisos. Revisamos qué ve exactamente el usuario en cada escenario.</p></div>
+          <div class="flow-panel" id="es-api-map-detail-3"><p class="flow-eyebrow">Paso 4 / 4</p><p class="flow-title"><strong>Acompañar el lanzamiento</strong></p><p>Acordamos quién atiende las primeras incidencias y qué trazabilidad permite diagnosticar un fallo en logs sin exponer datos personales.</p></div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="workstories">
+      <article class="story" id="es-certification">
+        <p class="kicker">Experiencia en SaaS · Avantio</p>
+        <h3>¿Cómo probamos una integración?</h3>
+        <p>Un compañero y yo propusimos dos formas de validar lo que veía el usuario en la web del partner: grabación guiada para casos sencillos y recorrido conjunto en staging para los complejos, consultando logs solo cuando aparecía un problema de API.</p>
+        <details class="case-entry" id="es-chatbot">
+          <summary><span class="case-meta">Leer caso</span><strong>De «queremos un chatbot» a un plan de integración</strong></summary>
+          <div class="case-copy">
+            <p>Varios clientes externos querían usar la API para crear chatbots o conectar sus centros de atención. El punto de partida era lo que el usuario necesitaba resolver, no una lista de endpoints.</p>
+            <p>Lideré varios de esos proyectos de integración, guiando a los partners en los datos necesarios, las llamadas correctas, la validación de escenarios y el paso a producción.</p>
+          </div>
+        </details>
+        <details class="case-entry" id="es-errors">
+          <summary><span class="case-meta">Leer caso</span><strong>Qué hacer cuando un error no ayuda al cliente</strong></summary>
+          <div class="case-copy">
+            <p>Algunos partners recibían mensajes genéricos que no distinguían un problema de acceso de otro fallo, generando escalados repetidos a soporte.</p>
+            <p>Creé una herramienta interna de análisis para cruzar dudas, seguimiento e incidencias repetidas, proponiendo a Producto e Ingeniería respuestas de error más claras y mejor documentación.</p>
+          </div>
+        </details>
+      </article>
+      <article class="story" id="es-caixabank">
+        <p class="kicker">Experiencia en banca · NTT DATA</p>
+        <h3>¿Qué pasa cuando falla una consulta?</h3>
+        <p>En banca aprendí que un error también forma parte del contrato. En CaixaBank trabajaba con negocio y desarrollo para que ambos supieran exactamente qué responder cuando faltaba un dato o una operación no era posible.</p>
+        <details class="case-entry" id="es-sabadell">
+          <summary><span class="case-meta">Banco Sabadell</span><strong>Servicios REST y procesos batch</strong></summary>
+          <div class="case-copy"><p>En Banco Sabadell trabajé con servicios REST y procesos batch para intercambiar y procesar datos. Optimicé consultas SQL en Oracle y colaboré con QA en la validación.</p></div>
+        </details>
+        <details class="case-entry" id="es-santander">
+          <summary><span class="case-meta">Santander</span><strong>Microservicios para pagos</strong></summary>
+          <div class="case-copy"><p>En Santander trabajé en microservicios de pagos con Java y Spring Boot, persistencia en PostgreSQL y validación de APIs con Postman en desarrollo y preproducción.</p></div>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <section class="section projects" id="es-projects">
+    <header class="section-head">
+      <p class="kicker">Código público y prototipos</p>
+      <h2>Proyectos <em>y demostraciones</em></h2>
+      <p>Repositorios públicos auditables y prototipos propios que reflejan cómo estructuro APIs, automatizaciones, aplicaciones web e infraestructura.</p>
+    </header>
+    <div aria-label="Filtrar proyectos" class="filters" hidden="" role="group">
+      <button aria-pressed="false" data-filter="integration" type="button">Integraciones e IA</button>
+      <button aria-pressed="false" data-filter="apps" type="button">Aplicaciones</button>
+      <button aria-pressed="false" data-filter="infra" type="button">Infraestructura</button>
+    </div>
+    <div class="cards">
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-desk"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>Integration Desk</h3></div></div>
+        <div class="card-text"><p>Clasifica consultas de partners y prepara borradores para revisión en n8n o Node.js.</p>
+        <details class="case" id="es-webhooks"><summary aria-label="Detalles · Integration Desk">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Usa ejemplos sintéticos para clasificar incidencias de integración y preparar borradores. El flujo de demostración no envía mensajes ni reintenta entregas automáticamente.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a><a aria-label="OpenAPI · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk/blob/main/openapi.json">OpenAPI<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-job"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>JobNavigator Community</h3></div></div>
+        <div class="card-text"><p>Adaptación de JobNavigator de vesaias para gestionar candidaturas y documentos.</p>
+        <details class="case" id="es-jobnavigator"><summary aria-label="Detalles · JobNavigator Community">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Adaptado de <a href="https://github.com/vesaias/jobnavigator">JobNavigator de vesaias</a>: tablero por etapas, prioridades visibles y separación entre CV base y cartas adaptadas.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · JobNavigator Community" class="project-link" href="https://github.com/adrisan86/jobnavigator-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-replay"></use></svg></div><div class="card-text"><p class="kicker">Integraciones e IA</p><h3>Replay Check · n8n</h3></div></div>
+        <div class="card-text"><p>Determina cuándo merece la pena reintentar un webhook fallido con trazabilidad clara.</p>
+        <details class="case"><summary aria-label="Detalles · Replay Check · n8n">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Demostración con datos ficticios que organiza la evidencia de una entrega, valora un reintento y deja nota antes de actuar.</p></div></details></div>
+        <div class="card-links"><span class="note">Proyecto privado</span></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-ritmo"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Ritmo</h3></div></div>
+        <div class="card-text"><p>Reproductor web autoalojado para explorar tu propia biblioteca musical desde el móvil.</p>
+        <details class="case" id="es-audio"><summary aria-label="Detalles · Ritmo">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Navegación por colecciones pensada para móvil, manteniendo la edición pública separada de cualquier biblioteca personal.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Ritmo" class="project-link" href="https://github.com/adrisan86/ritmo-player">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cesta"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Smart Grocery Basket</h3></div></div>
+        <div class="card-text"><p>Calcula cuándo compensa visitar otra tienda incluyendo el coste de cada parada extra.</p>
+        <details class="case" id="es-basket"><summary aria-label="Detalles · Smart Grocery Basket">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Cálculo exacto en céntimos enteros sobre las 255 combinaciones del catálogo de ejemplo; a igualdad de coste gana la opción con menos paradas.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Smart Grocery Basket" class="project-link" href="https://github.com/adrisan86/smart-grocery-basket">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a><a aria-label="Probar · Smart Grocery Basket" class="project-link" href="https://adrisan86.github.io/smart-grocery-basket/">Probar<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-absolute"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Absolute Ear</h3></div></div>
+        <div class="card-text"><p>Entrenamiento auditivo local en el navegador con afinador, piano y lector MusicXML.</p>
+        <details class="case"><summary aria-label="Detalles · Absolute Ear">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Funciona completamente en local con una partitura sintética de ejemplo sin subir archivos a ningún servidor.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Absolute Ear" class="project-link" href="https://github.com/adrisan86/absolute-ear-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cad"></use></svg></div><div class="card-text"><p class="kicker">Aplicaciones</p><h3>Image to CAD Community</h3></div></div>
+        <div class="card-text"><p>Convierte referencias visuales en contornos SVG editables para FreeCAD.</p>
+        <details class="case" id="es-cad"><summary aria-label="Detalles · Image to CAD Community">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Extrae geometría editable manteniendo manual la verificación de cotas, tolerancias y preparación de impresión.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Image to CAD Community" class="project-link" href="https://github.com/adrisan86/image-to-cad-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-survival"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Survival Station</h3></div></div>
+        <div class="card-text"><p>Portal local con mapas, guías y referencias diseñado para funcionar sin Internet.</p>
+        <details class="case"><summary aria-label="Detalles · Survival Station">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Prioriza disponibilidad offline y consulta rápida cuando se pierde la conectividad.</p></div></details></div>
+        <div class="card-links"><span class="note">Proyecto privado</span></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-kanvas"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Kanvas</h3></div></div>
+        <div class="card-text"><p>Control de cambios que separa preparación, revisión y despliegue con aprobación clara.</p>
+        <details class="case" id="es-operations"><summary aria-label="Detalles · Kanvas">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Aporta trazabilidad operativa para saber qué se cambia y qué acción toca si algo no sale bien.</p></div></details></div>
+        <div class="card-links"><span class="note">Proyecto privado</span></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-monitor"></use></svg></div><div class="card-text"><p class="kicker">Infraestructura</p><h3>Pi Monitor</h3></div></div>
+        <div class="card-text"><p>Vista operativa de disponibilidad, temperatura, disco y servicios en laboratorio propio.</p>
+        <details class="case"><summary aria-label="Detalles · Pi Monitor">Detalles<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Centraliza señales críticas para investigar incidencias sin abrir múltiples herramientas.</p></div></details></div>
+        <div class="card-links"><span class="note">Proyecto privado</span></div>
+      </article>
+    </div>
+  </section>
+
+  <aside class="mid">
+    <div>
+      <h2>¿Quieres ver la demo <em>o revisar un proceso?</em></h2>
+      <p>Podemos revisar tu flujo actual en una llamada corta o consultar mi CV técnico si buscas apoyo de ingeniería.</p>
+    </div>
+    <div class="quick">
+      <a class="button" data-contact="" href="#es-contact">Agendar conversación</a>
+      <a class="plain download" download="" href="cv/adrian-sanchis-es.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Descargar CV</a>
+    </div>
+  </aside>
+
+  <section class="section experience" id="es-experience">
+    <header class="section-head">
+      <p class="kicker">Credenciales</p>
+      <h2>Trayectoria <em>profesional</em></h2>
+    </header>
+    <div class="timeline">
+      <details class="role" open="">
+        <summary><span class="date">2026</span><span><strong>Avantio</strong><span class="role-name">Technical Integration Manager</span><span class="role-lead">Integraciones de partners en un SaaS de alquiler vacacional.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Acompañé a equipos que querían conectar chatbots y centros de atención con la API de reservas.</li><li>Trabajé con Producto y Soporte para aclarar errores y automaticé tareas repetitivas con n8n.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2024–2026</span><span><strong>NTT DATA · CaixaBank</strong><span class="role-name">Consultor de software / diseño de APIs</span><span class="role-lead">Análisis funcional y contratos API-first en banca.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Recogía requisitos funcionales y los convertía en contratos OpenAPI/Swagger y YAML en un entorno MuleSoft, de acuerdo con arquitectura y desarrollo.</li><li>Especificaba payloads y respuestas de error y elaboraba documentación LLD y UML. Apoyaba la validación y la entrega en distintos entornos.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2023–2024</span><span><strong>NTT DATA · Banco Sabadell</strong><span class="role-name">Consultor de software</span><span class="role-lead">Servicios REST, Oracle y procesos batch.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Implementé servicios REST y procesos batch para intercambiar y procesar datos entre sistemas. Optimicé consultas SQL en Oracle y colaboré con QA en la validación.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2022–2023</span><span><strong>NTT DATA · Santander</strong><span class="role-name">Consultor de software</span><span class="role-lead">Microservicios para servicios de pagos.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Desarrollé microservicios REST con Java y Spring Boot, integré PostgreSQL y validé APIs con Postman en desarrollo y preproducción.</li></ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section background">
+    <header class="section-head">
+      <p class="kicker">Base técnica</p>
+      <h2>Formación <em>y stack</em></h2>
+    </header>
+    <p class="degree">Grado en Ingeniería Electrónica de Telecomunicación · Universitat de València · 2018–2022</p>
+    <ul class="stack-grid">
+      <li><strong>Integraciones</strong>REST, OpenAPI/Swagger, YAML, OAuth/autenticación, webhooks, n8n y Postman.</li>
+      <li><strong>Ingeniería</strong>TypeScript/Node.js, Next.js, Java, Spring Boot, SQL, Oracle, PostgreSQL, JUnit y Playwright.</li>
+      <li><strong>Entrega</strong>Jira, Scrum/Kanban, documentación técnica, certificación de partners y UAT.</li>
+      <li><strong>Idiomas</strong>Español nativo e inglés profesional.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="es-homelab-title" class="section lab-case" id="es-homelab">
+    <header class="section-head">
+      <p class="kicker">Homelab e ingeniería práctica</p>
+      <h2 id="es-homelab-title">Del boceto <em>a la impresión 3D</em></h2>
+      <p>También diseño herramientas propias fuera del software de gestión. Para fijar la luz trasera de mi bici bajo el sillín diseñé un soporte paramétrico en tres diámetros de tija.</p>
+      <div aria-label="Diámetros en milímetros" class="sizes"><span>Ø 27,2</span><span>Ø 31,6</span><span>Ø 34,9</span> mm</div>
+    </header>
+    <figure class="lab-figure">
+      <fieldset class="flow-map">
+        <legend>Del encargo a la pieza</legend>
+        <input aria-controls="es-cad-map-detail-0" checked="" class="flow-choice" id="es-cad-map-0" name="es-cad-map" type="radio"/>
+        <input aria-controls="es-cad-map-detail-1" class="flow-choice" id="es-cad-map-1" name="es-cad-map" type="radio"/>
+        <input aria-controls="es-cad-map-detail-2" class="flow-choice" id="es-cad-map-2" name="es-cad-map" type="radio"/>
+        <input aria-controls="es-cad-map-detail-3" class="flow-choice" id="es-cad-map-3" name="es-cad-map" type="radio"/>
+        <div class="flow-nodes">
+          <label class="flow-node" for="es-cad-map-0"><span aria-hidden="true" class="flow-number">01</span><span>La medida</span></label>
+          <label class="flow-node" for="es-cad-map-1"><span aria-hidden="true" class="flow-number">02</span><span>El boceto</span></label>
+          <label class="flow-node" for="es-cad-map-2"><span aria-hidden="true" class="flow-number">03</span><span>El modelo</span></label>
+          <label class="flow-node" for="es-cad-map-3"><span aria-hidden="true" class="flow-number">04</span><span>La impresión</span></label>
+        </div>
+        <div aria-live="polite" class="flow-panels">
+          <div class="flow-panel" id="es-cad-map-detail-0"><p class="flow-eyebrow">Paso 1 / 4</p><p class="flow-title"><strong>Empezar por la medida real</strong></p><p>Mido el diámetro del tubo del sillín (por ejemplo 31,6 mm) para seleccionar la curva exacta de apoyo.</p></div>
+          <div class="flow-panel" id="es-cad-map-detail-1"><p class="flow-eyebrow">Paso 2 / 4</p><p class="flow-title"><strong>Fijación sin perforar</strong></p><p>Soporte en L para la luz Wurkkos HD03 con paso para bridas que evita modificar el cuadro.</p></div>
+          <div class="flow-panel" id="es-cad-map-detail-2"><p class="flow-eyebrow">Paso 3 / 4</p><p class="flow-title"><strong>Diseño paramétrico en FreeCAD</strong></p><p>Cambio la curva de apoyo sin redibujar el resto y verifico la geometría antes de exportar.</p></div>
+          <div class="flow-panel" id="es-cad-map-detail-3"><p class="flow-eyebrow">Paso 4 / 4</p><p class="flow-title"><strong>Verificación en STL</strong></p><p>Cada variante queda lista en STL para comprobar visibilidad, sujeción y holgura con la rueda.</p></div>
+        </div>
+      </fieldset>
+    </figure>
+    <a class="plain" href="https://github.com/adrisan86/image-to-cad-community">Ver repositorio Image to CAD<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+  </section>
+
+  <section aria-labelledby="es-faq-title" class="section" id="es-faq">
+    <header class="section-head">
+      <p class="kicker">Preguntas frecuentes</p>
+      <h2 id="es-faq-title">Cómo <em>empezamos</em></h2>
+    </header>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>¿Qué tipo de proyectos encajan mejor?</summary>
+        <p>Integraciones entre herramientas que hoy requieren copiar datos a mano, automatizaciones con n8n e IA con control humano, y software a medida con backend limpio y pruebas automatizadas.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Trabajas solo con alquiler vacacional?</summary>
+        <p>No. La consultoría atiende varios sectores. El alquiler vacacional es el primer vertical con demostración completa por mi experiencia directa integrando APIs y partners en ese dominio.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo se define el alcance antes de empezar?</summary>
+        <p>Empezamos por un diagnóstico corto centrado en un problema concreto. Definimos alcance, entregas verificables, límites del soporte y propiedad del código antes de escribir una línea.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Puedo ver la demo de Linde Stays y el chatbot en directo?</summary>
+        <p>Sí. Al ser un entorno técnico privado con datos ficticios, puedo enseñarte la web, el PMS simulado, el buzón de recepción y el widget de chat en una sesión breve.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="es-contact">
+    <div>
+      <p class="kicker">Contacto</p>
+      <h2>¿Lo <em>hablamos?</em></h2>
+      <p>Cuéntame qué proceso quieres automatizar o qué integración necesitas poner en producción. Sin formularios ficticios: contacto directo.</p>
+    </div>
+    <div class="actions">
+      <a class="mail" href="mailto:adrian.sanchisro24@gmail.com?subject=Consulta%20Sanchis%20Digital%20Engineering&amp;body=Hola%2C%20Adri%C3%A1n.%20Me%20gustar%C3%ADa%20hablar%20contigo%20sobre%20un%20proyecto%20o%20integraci%C3%B3n%E2%80%A6">Escríbeme un correo</a>
+      <a class="button" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+      <a class="plain" href="https://github.com/adrisan86">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <span>Sanchis Digital Engineering (marca provisional) · Adrián Sanchis Rodríguez · Valencia</span>
+  <a class="ux-up" aria-label="Volver al inicio" href="#es-top"><svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-up"></use></svg></a>
+</footer>
 </div>
-<nav aria-label="Main navigation" id="en-nav"><a href="#en-cases">Case studies</a><a href="#en-projects">Projects</a><a href="#en-experience">Experience</a><a href="#en-homelab">Homelab</a><a class="contact-mobile" href="#en-contact">Contact</a></nav>
-</div></header>
-<main class="wrap" id="en-start" tabindex="-1">
-<section class="hero"><div>
-<p class="location"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-pin"></use></svg> Valencia, Spain</p>
-<h1>API design <span>&amp; integrations.</span></h1>
-<p class="lede"><span><strong>I’m Adrián.</strong> I like sitting down with the people who will use an API, finding out what they need and designing it with them. I’ve worked in banking and vacation rental software, helping teams from the first conversation through launch.</span></p>
-<div class="actions">
-<a class="button" href="#en-cases">Case studies <svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-arrow"></use></svg></a>
-<a class="plain" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn <svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a>
-</div><div class="quick"><a class="download" download="" href="cv/adrian-sanchis-en.pdf"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Download my CV</a><a data-contact="" href="#en-contact">Get in touch</a></div></div>
-<img alt="The website requests a booking with GET and the API returns 200 OK." class="diagram" fetchpriority="high" height="476" src="api.svg" width="600"/>
-</section>
-<section aria-labelledby="en-cases-title" class="section portfolio-cases" id="en-cases"><header class="section-head"><p class="kicker">Case studies</p><h2 id="en-cases-title">From requirements <em>to launch</em></h2><p>A team wants its chatbot to look up a booking. Before writing any code, I ask a question that shapes the whole design. What should the person on the other end be allowed to see?</p></header>
-<div class="flow-feature"><fieldset class="flow-map"><legend>Integration stages</legend><input aria-controls="en-api-map-detail-0" checked="" class="flow-choice" id="en-api-map-0" name="en-api-map" type="radio"/>
-<input aria-controls="en-api-map-detail-1" class="flow-choice" id="en-api-map-1" name="en-api-map" type="radio"/>
-<input aria-controls="en-api-map-detail-2" class="flow-choice" id="en-api-map-2" name="en-api-map" type="radio"/>
-<input aria-controls="en-api-map-detail-3" class="flow-choice" id="en-api-map-3" name="en-api-map" type="radio"/>
-<div class="flow-nodes"><label class="flow-node" for="en-api-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Requirements</span></label><label class="flow-node" for="en-api-map-1"><span aria-hidden="true" class="flow-number">02</span><span>API contract</span></label><label class="flow-node" for="en-api-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Testing</span></label><label class="flow-node" for="en-api-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Launch</span></label></div>
-<div aria-live="polite" class="flow-panels"><div class="flow-panel" id="en-api-map-detail-0"><p class="flow-eyebrow">Step 1 / 4</p><p class="flow-title"><strong>Decide what the chatbot can do</strong></p><p>Checking an arrival date and changing a booking are two separate actions. They need different permissions.</p></div><div class="flow-panel" id="en-api-map-detail-1"><p class="flow-eyebrow">Step 2 / 4</p><p class="flow-title"><strong>Define the responses</strong></p><p>In OpenAPI I specify the booking identifier, the response and how to tell a missing booking from an access issue.</p></div><div class="flow-panel" id="en-api-map-detail-2"><p class="flow-eyebrow">Step 3 / 4</p><p class="flow-title"><strong>Try the difficult cases together</strong></p><p>We try a valid booking, a cancelled one and a request without permission. We check the message the guest sees each time.</p></div><div class="flow-panel" id="en-api-map-detail-3"><p class="flow-eyebrow">Step 4 / 4</p><p class="flow-title"><strong>Stay close after release</strong></p><p>We agree who handles the first support requests and how to trace a call without copying personal data.</p></div></div></fieldset></div>
-<div class="workstories"><article class="story" id="en-certification"><p class="kicker">Avantio</p><h3>How do we test an integration?</h3><p>A colleague and I set up two ways to check what users saw on the partner’s website. A guided recording was enough for simple cases. For complex ones, we walked through the site together in staging. We only checked the logs when there was an API issue.</p><details class="case-entry" id="en-chatbot"><summary><span class="case-meta">Read more</span><strong>Turning “we want a chatbot” into an integration plan</strong></summary><div class="case-copy"><p>External customers wanted to use our API to build chatbots or connect their contact centres. We started with what the user needed to accomplish, not a list of endpoints.</p><p>I led several of these integration projects. I guided partners through the data they needed, which calls to use, how to test the scenarios and when to go live.</p><p>The partner built its solution. My role was to give them a clear technical path and check that the integration with our API worked as intended.</p></div></details><details class="case-entry" id="en-errors"><summary><span class="case-meta">Read more</span><strong>When an error message gives the customer no next step</strong></summary><div class="case-copy"><p>Some partners saw generic messages that didn’t tell them whether they lacked access or had hit another kind of failure. Support was escalating questions that kept recurring.</p><p>I built an internal analysis tool to connect partner questions, integration progress and recurring issues. I used those patterns to propose clearer API error responses and documentation changes to Product and Engineering.</p><p>Recurring issues became specific changes we could discuss with Product, and Support had better references for common questions.</p></div></details></article>
-<article class="story" id="en-caixabank"><p class="kicker">NTT DATA</p><h3>What happens when a lookup fails?</h3><p>In banking I learned that errors are part of the contract. At CaixaBank I worked with business and engineering teams to define what happens when data is missing or a request cannot be fulfilled.</p><details class="case-entry" id="en-sabadell"><summary><span class="case-meta">Banco Sabadell</span><strong>REST services and batch processing</strong></summary><div class="case-copy"><p>At Banco Sabadell I worked on REST services and batch jobs that exchanged and processed data. I optimised Oracle SQL queries and worked with QA on validation.</p></div></details><details class="case-entry" id="en-santander"><summary><span class="case-meta">Santander</span><strong>Payment microservices</strong></summary><div class="case-copy"><p>At Santander I worked on payment microservices with Java and Spring Boot, PostgreSQL persistence and API validation with Postman in development and pre-production.</p></div></details></article>
-</div></section>
-<section class="section projects" id="en-projects"><header class="section-head"><p class="kicker">Code and prototypes</p><h2>Personal <em>projects</em></h2></header><div aria-label="Filter projects" class="filters" hidden="" role="group"><button aria-pressed="false" data-filter="integration" type="button">Integrations &amp; AI</button><button aria-pressed="false" data-filter="apps" type="button">Applications</button><button aria-pressed="false" data-filter="infra" type="button">Infrastructure</button></div><div class="cards"><article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-desk"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>Integration Desk</h3><p>Triage partner requests and draft replies for review with n8n or Node.js.</p><details class="case" id="en-webhooks"><summary aria-label="Details · Integration Desk">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>When a delivery fails, you need to know what happened and whether a retry makes sense before taking action.</p><p>In Integration Desk I used synthetic examples to classify integration issues and prepare drafts. Replay Check shows how to organise delivery evidence, assess a retry and leave a note for review.</p><p>Public examples are fictional. The demonstration workflow does not send messages or retry deliveries automatically.</p></div></details><div class="card-links"><a aria-label="GitHub · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a aria-label="OpenAPI · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk/blob/main/openapi.json">OpenAPI<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-job"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>JobNavigator Community</h3><p>An adaptation of JobNavigator by vesaias for tracking applications and documents.</p><details class="case" id="en-jobnavigator"><summary aria-label="Details · JobNavigator Community">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>I adapted the board and application pages from <a href="https://github.com/vesaias/jobnavigator">JobNavigator by vesaias</a>.</p><p>Saving job links was easy. Remembering what I had submitted, what was closing soon and what to say on a call was the harder part.</p><p>I organised the board into stages, with visible priorities, confirmed closing dates and a dossier per application. I separated reusable résumés by language from role-specific cover letters.</p><p>Search can prepare opportunities for review. The final review and decision to apply stay with me.</p></div></details><div class="card-links"><a aria-label="GitHub · JobNavigator Community" class="project-link" href="https://github.com/adrisan86/jobnavigator-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="integration"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-replay"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>Replay Check · n8n</h3><p>Decide whether a failed webhook is worth retrying.</p><details class="case"><summary aria-label="Details · Replay Check · n8n">Details<i aria-hidden="true" class="toggle"></i></summary><p>A demonstration with fictional data: explain what happened to a delivery, identify what should be retried, and leave a clear record before anyone takes action.</p></details><div class="card-links"><span class="note">Private project</span></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-ritmo"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Ritmo</h3><p>A web player for your own music library.</p><details class="case" id="en-audio"><summary aria-label="Details · Ritmo">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>For Ritmo, the challenge was making a personal library easy to browse on a phone. I organised navigation around collections and kept the public edition separate from any personal library.</p><p>For Absolute Ear, the goal was to practise without uploading scores. I brought together a tuner, a piano and local MusicXML reading, with a synthetic score to try.</p><p>In both projects, where the data lives was a design decision from the start.</p></div></details><div class="card-links"><a aria-label="GitHub · Ritmo" class="project-link" href="https://github.com/adrisan86/ritmo-player">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cesta"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Smart Grocery Basket</h3><p>Find out when an extra shopping stop pays off.</p><details class="case" id="en-basket"><summary aria-label="Details · Smart Grocery Basket">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>The sample basket costs €6.79 at one store and €6.47 across three. The 32-cent saving depends on the cost of each extra trip.</p><p>I calculated costs in integer cents and tested all 255 non-empty product selections. Ties favour fewer stops.</p><p>At ten cents per extra stop, two stores are the best choice. The total including travel comes to €6.63.</p></div></details><div class="card-links"><a aria-label="GitHub · Smart Grocery Basket" class="project-link" href="https://github.com/adrisan86/smart-grocery-basket">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a aria-label="Try it · Smart Grocery Basket" class="project-link" href="https://adrisan86.github.io/smart-grocery-basket/">Try it<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-absolute"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Absolute Ear</h3><p>Ear training in the browser.</p><details class="case"><summary aria-label="Details · Absolute Ear">Details<i aria-hidden="true" class="toggle"></i></summary><p>The public edition includes a tuner, piano, and local MusicXML reading. Try it with a synthetic score without uploading files to a server.</p></details><div class="card-links"><a aria-label="GitHub · Absolute Ear" class="project-link" href="https://github.com/adrisan86/absolute-ear-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="apps"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cad"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Image to CAD Community</h3><p>From a visual reference to an editable design.</p><details class="case" id="en-cad"><summary aria-label="Details · Image to CAD Community">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>I wanted to use an image as a reference without being stuck with a final file that was hard to modify.</p><p>Image to CAD extracts an SVG outline to continue editing in FreeCAD. In my private setup, I also tested an MCP workflow to create a simple solid, change a dimension and reopen the project to verify the result.</p><p>I still check dimensions and tolerances and prepare the print manually. The homelab diagram shows where each step fits.</p></div></details><div class="card-links"><a aria-label="GitHub · Image to CAD Community" class="project-link" href="https://github.com/adrisan86/image-to-cad-community">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-survival"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Survival Station</h3><p>A personal library that works offline.</p><details class="case"><summary aria-label="Details · Survival Station">Details<i aria-hidden="true" class="toggle"></i></summary><p>A local portal for maps, guides, and references. The design prioritizes access when the internet connection drops.</p></details><div class="card-links"><span class="note">Private project</span></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-kanvas"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Kanvas</h3><p>Manage technical changes with a clear approval step.</p><details class="case" id="en-operations"><summary aria-label="Details · Kanvas">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Three personal projects tackle different problems: losing internet access, deploying without review and not knowing at a glance which service needs attention.</p><p>Survival Station keeps maps and references available offline. Kanvas separates preparation, review and deployment. Pi Monitor brings signals such as temperature, storage and availability into one view.</p><p>The shared idea is to see what’s happening and know what to do next, even when a connection is missing or a change hasn’t gone to plan.</p></div></details><div class="card-links"><span class="note">Private project</span></div></div></article>
-<article class="card" data-category="infra"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-monitor"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Pi Monitor</h3><p>An operations view for a home lab.</p><details class="case"><summary aria-label="Details · Pi Monitor">Details<i aria-hidden="true" class="toggle"></i></summary><p>Brings together availability, temperature, storage, and service status so a fault can be investigated without opening several tools.</p></details><div class="card-links"><span class="note">Private project</span></div></div></article>
-</div></section>
-<aside class="mid"><div><h2>Looking for <em>a teammate?</em></h2><p>Here’s my CV. If it sounds like a match, I’d love to hear about your project.</p></div><div class="quick"><a class="download" download="" href="cv/adrian-sanchis-en.pdf"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Download my CV</a><a data-contact="" href="#en-contact">Get in touch</a></div></aside><section class="section experience" id="en-experience"><header class="section-head"><p class="kicker">My path</p><h2>Work <em>history</em></h2></header><div class="timeline"><details class="role" open=""><summary><span class="date">2026</span><span><strong>Avantio</strong><span class="role-name">Technical Integration Manager</span><span class="role-lead">Partner integrations for a vacation rental SaaS platform.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>I helped teams connect chatbots and call centres to the booking API.</li><li>I worked with Product and Support to clarify errors and used n8n to automate repetitive tasks.</li></ul></details><details class="role"><summary><span class="date">2024–2026</span><span><strong>NTT DATA · CaixaBank</strong><span class="role-name">Software Consultant / API Design</span><span class="role-lead">Functional requirements and API-first contracts for banking.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Translated functional requirements into OpenAPI/Swagger and YAML contracts in a MuleSoft environment, working with architecture and development teams.</li><li>Specified payloads and error responses, produced LLD and UML documentation, and supported validation and delivery across environments.</li></ul></details><details class="role"><summary><span class="date">2023–2024</span><span><strong>NTT DATA · Banco Sabadell</strong><span class="role-name">Software Consultant</span><span class="role-lead">REST services, Oracle, and batch processing.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Implemented REST services and batch jobs for data processing and systems integration. Optimized Oracle SQL queries and worked with QA on validation.</li></ul></details><details class="role"><summary><span class="date">2022–2023</span><span><strong>NTT DATA · Santander</strong><span class="role-name">Software Consultant</span><span class="role-lead">Microservices for payment services.</span></span><i aria-hidden="true" class="toggle"></i></summary><ul><li>Built Java and Spring Boot REST microservices, integrated PostgreSQL, and validated APIs with Postman in development and pre-production.</li></ul></details></div></section>
-<section class="section background"><h2>Training <em>and tools</em></h2><p class="degree">Bachelor’s Degree in Telecommunications Electronic Engineering · Universitat de València · 2018–2022</p><ul><li><strong>Integration</strong>REST, OpenAPI/Swagger, YAML, OAuth/authentication, webhooks, and Postman.</li><li><strong>Engineering</strong>Java, Spring Boot, SQL, Oracle, PostgreSQL, JUnit, and Mockito.</li><li><strong>Delivery</strong>Jira, Scrum/Kanban, technical documentation, certification, and UAT.</li><li><strong>Languages</strong>Native Spanish and professional working English.</li></ul></section>
-<section aria-labelledby="en-homelab-title" class="section lab-case" id="en-homelab">
-<header class="section-head"><p class="kicker">Home lab</p><h2 id="en-homelab-title">From sketch <em>to 3D print</em></h2><p>I wanted to mount a rear light on my bike. Seatposts come in different sizes, so I designed three versions of a bracket for the Wurkkos HD03.</p><div class="sizes"><span>Ø 27.2</span><span>Ø 31.6</span><span>Ø 34.9</span> mm</div></header>
-<figure class="lab-figure"><fieldset class="flow-map"><legend>From a brief to a 3D part</legend><input aria-controls="en-cad-map-detail-0" checked="" class="flow-choice" id="en-cad-map-0" name="en-cad-map" type="radio"/>
-<input aria-controls="en-cad-map-detail-1" class="flow-choice" id="en-cad-map-1" name="en-cad-map" type="radio"/>
-<input aria-controls="en-cad-map-detail-2" class="flow-choice" id="en-cad-map-2" name="en-cad-map" type="radio"/>
-<input aria-controls="en-cad-map-detail-3" class="flow-choice" id="en-cad-map-3" name="en-cad-map" type="radio"/>
-<div class="flow-nodes"><label class="flow-node" for="en-cad-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Measurements</span></label><label class="flow-node" for="en-cad-map-1"><span aria-hidden="true" class="flow-number">02</span><span>Sketch</span></label><label class="flow-node" for="en-cad-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Model</span></label><label class="flow-node" for="en-cad-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Print</span></label></div>
-<div aria-live="polite" class="flow-panels"><div class="flow-panel" id="en-cad-map-detail-0"><p class="flow-eyebrow">Step 1 / 4</p><p class="flow-title"><strong>Start with the bike</strong></p><p>The seatpost diameter determines the curve of the bracket. For a 31.6 mm post I would use the matching version.</p></div><div class="flow-panel" id="en-cad-map-detail-1"><p class="flow-eyebrow">Step 2 / 4</p><p class="flow-title"><strong>Make room for cable ties</strong></p><p>One face of the L-shaped bracket rests on the post. The other supports the light. Cable ties avoid drilling the bike.</p></div><div class="flow-panel" id="en-cad-map-detail-2"><p class="flow-eyebrow">Step 3 / 4</p><p class="flow-title"><strong>Keep the geometry editable</strong></p><p>FreeCAD lets me change the curve without redrawing the rest. I use my server to prepare geometry and check the result on my computer.</p></div><div class="flow-panel" id="en-cad-map-detail-3"><p class="flow-eyebrow">Step 4 / 4</p><p class="flow-title"><strong>Check the fit</strong></p><p>I save each variant as an STL. Before riding I would check that the light is visible and the bracket cannot twist or rub against the wheel.</p></div></div></fieldset>
-</figure>
 
-<a class="plain" href="https://github.com/adrisan86/image-to-cad-community">View the public Image to CAD repository<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a>
-</section>
-<section class="contact" id="en-contact"><div><p class="kicker">Contact</p><h2>Let’s <em>talk.</em></h2><p>Tell me what you’re building and where I could help.</p></div><div class="actions"><a class="button" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a class="plain" href="https://github.com/adrisan86">GitHub<svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-open"></use></svg></a><a class="mail" href="mailto:adrian.sanchisro24@gmail.com?subject=I%20saw%20your%20portfolio&amp;body=Hi%20Adri%C3%A1n%2C%20I%20saw%20your%20CV%20on%20your%20website%20and%20would%20like%20to%20talk%20about%E2%80%A6">Email me</a></div></section>
-</main><footer class="wrap footer"><span>Adrián Sanchis Rodríguez</span><a class="ux-up" aria-label="Back to top" href="#en-top"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-up"></use></svg></a></footer></div></body></html>
+<!-- ===================== ENGLISH ===================== -->
+<div class="lang" data-lang="en" lang="en">
+<header class="mast" id="en-top">
+  <a class="skip" href="#en-start">Skip to content</a>
+  <div class="wrap bar">
+    <a class="brand" href="#en-start">
+      <img alt="" height="36" src="icon.svg" width="36"/>
+      <span class="brand-stack">
+        <span>Sanchis Digital Engineering</span>
+        <span class="brand-sub">By Adrián Sanchis · Valencia</span>
+      </span>
+    </a>
+    <div class="tools">
+      <a aria-label="ES · Cambiar a español" class="language" data-switch="es" href="#es-start" hreflang="es" lang="es"><svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-globe"></use></svg>ES</a>
+      <a class="contact-link" href="#en-contact" aria-label="Contact me"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" width="18" height="18"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span class="ux-contact-label">Let’s talk</span></a>
+      <button aria-controls="en-nav" aria-expanded="false" aria-label="Menu" class="menu" hidden="" type="button"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-menu"></use></svg><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-close"></use></svg></button>
+    </div>
+    <nav aria-label="Main navigation" id="en-nav">
+      <a href="#en-services">Services</a>
+      <a href="#en-vertical">Vacation rental</a>
+      <a href="#en-cases">How I work</a>
+      <a href="#en-projects">Projects</a>
+      <a href="#en-experience">Track record</a>
+      <a href="#en-faq">FAQ</a>
+      <a class="contact-mobile" href="#en-contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="en-start" tabindex="-1">
+  <section class="hero">
+    <div>
+      <div class="eyebrow-row">
+        <p class="location"><svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-pin"></use></svg>Valencia, Spain</p>
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>Engineering consultancy · Provisional brand</p>
+      </div>
+      <h1>Custom software, API integrations <span>&amp; automation.</span></h1>
+      <p class="lede"><strong>I’m Adrián Sanchis.</strong> I help companies connect their tools, eliminate manual work and ship reliable software with clear contracts. We start with one concrete improvement—such as routing a form enquiry to the right owner and alerting if it is still pending after 24 hours—and take it cleanly to production.</p>
+      <div class="actions">
+        <a class="button" data-contact="" href="#en-contact">Book a discovery call <svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-arrow"></use></svg></a>
+        <a class="plain" href="#en-vertical">View hospitality vertical <svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-arrow"></use></svg></a>
+      </div>
+      <div class="quick">
+        <a class="download" download="" href="cv/adrian-sanchis-en.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Download CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn <svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+        <a href="https://github.com/adrisan86">GitHub <svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+      </div>
+    </div>
+    <img alt="API integration flow between Web, BFF or n8n and PMS with PostgreSQL." class="diagram" fetchpriority="high" height="440" src="api.svg" width="600"/>
+  </section>
+
+  <section aria-labelledby="en-services-title" class="section" id="en-services">
+    <header class="section-head">
+      <p class="kicker">Services</p>
+      <h2 id="en-services-title">Practical engineering built for <em>real operations</em></h2>
+      <p>I work across sectors solving bottlenecks between web apps, forms, databases and customer operations—with clean contracts and no black boxes.</p>
+    </header>
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="service-num">01 / INTEGRATIONS</span>
+        <h3>API integrations &amp; OpenAPI contracts</h3>
+        <p>Designing, connecting and certifying APIs across your website, PMS, CRM or ERP. Role-scoped permissions, clear error contracts and joint staging validation before launch.</p>
+        <ul class="service-tags"><li>REST / OpenAPI 3.1</li><li>Webhooks</li><li>OAuth / API Keys</li><li>Idempotency</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">02 / AUTOMATION</span>
+        <h3>Workflow automation with n8n &amp; applied AI</h3>
+        <p>Traceable workflows that triage enquiries, route them to the right person, trigger 24-hour SLA alerts and draft replies with human review before anything reaches a customer.</p>
+        <ul class="service-tags"><li>n8n</li><li>Inbox triage</li><li>SLA alerts</li><li>Human-in-the-loop</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">03 / CUSTOM SOFTWARE</span>
+        <h3>Custom web, backend &amp; data engineering</h3>
+        <p>Fast web applications, booking engines, internal consoles and APIs backed by PostgreSQL with automated tests, maintainable code and reproducible deployments.</p>
+        <ul class="service-tags"><li>Next.js / Node.js</li><li>Java / Spring Boot</li><li>PostgreSQL</li><li>Playwright</li></ul>
+      </article>
+      <article class="service-card">
+        <span class="service-num">04 / DELIVERY</span>
+        <h3>Validation, documentation &amp; ongoing support</h3>
+        <p>Clear technical documentation, isolated staging environments and hands-on launch support so your team can operate the system with confidence.</p>
+        <ul class="service-tags"><li>Isolated staging</li><li>Postman / Swagger</li><li>Audit trails</li><li>Scoped support</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-vertical-title" class="section" id="en-vertical">
+    <header class="section-head">
+      <p class="kicker">First practical vertical</p>
+      <h2 id="en-vertical-title">Vacation rental <em>&amp; hospitality</em></h2>
+      <p>Building on hands-on partner integration experience in vacation-rental SaaS, I created a full technical demo showing how a direct booking website, PMS API and guest assistant work together.</p>
+    </header>
+    <div class="vertical-panel">
+      <div class="vertical-copy">
+        <span class="vertical-badge">Private technical case · Linde Stays</span>
+        <h3>Direct booking site, PostgreSQL PMS mock &amp; standalone guest chat widget</h3>
+        <p><strong>Linde Stays</strong> is an end-to-end demonstration built with fictional data to validate real production architecture without external accounts. It covers search, quotes, concurrency-safe holds, sandbox card checkout and verified guest-to-reception messaging.</p>
+        <p>The guest assistant lives in a separate embeddable module (Shadow DOM + isolated iframe with its own BFF) designed to drop into custom sites or WordPress without exposing API keys in the browser.</p>
+        <p class="vertical-note">Private technical demonstration using fictional data. Available for a live walkthrough during a discovery call.</p>
+      </div>
+      <ul class="vertical-specs">
+        <li><strong>Booking engine with GiST exclusion</strong><span>PostgreSQL arbitrates blocks, holds and confirmed stays under concurrency with zero double bookings.</span></li>
+        <li><strong>Documented PMS API (OpenAPI 3.1)</strong><span>31 operations with role-scoped keys (admin, booking, chat), audit events and strict idempotency.</span></li>
+        <li><strong>Optional Stripe Checkout sandbox</strong><span>Transactional webhook fulfillment, HttpOnly return capability and late-payment incident handling.</span></li>
+        <li><strong>Standalone chat widget</strong><span>Bilingual (ES/EN), verified booking lookup, reception inbox and strict CSP isolation.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-cases-title" class="section portfolio-cases" id="en-cases">
+    <header class="section-head">
+      <p class="kicker">How I work</p>
+      <h2 id="en-cases-title">From requirements <em>to production</em></h2>
+      <p>A team wants its assistant to look up a booking or automate a critical workflow. Before writing code, one question shapes the whole design: what should each actor see, and what happens when a call fails?</p>
+    </header>
+    <div class="flow-feature">
+      <fieldset class="flow-map">
+        <legend>Integration stages</legend>
+        <input aria-controls="en-api-map-detail-0" checked="" class="flow-choice" id="en-api-map-0" name="en-api-map" type="radio"/>
+        <input aria-controls="en-api-map-detail-1" class="flow-choice" id="en-api-map-1" name="en-api-map" type="radio"/>
+        <input aria-controls="en-api-map-detail-2" class="flow-choice" id="en-api-map-2" name="en-api-map" type="radio"/>
+        <input aria-controls="en-api-map-detail-3" class="flow-choice" id="en-api-map-3" name="en-api-map" type="radio"/>
+        <div class="flow-nodes">
+          <label class="flow-node" for="en-api-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Requirements</span></label>
+          <label class="flow-node" for="en-api-map-1"><span aria-hidden="true" class="flow-number">02</span><span>API contract</span></label>
+          <label class="flow-node" for="en-api-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Testing</span></label>
+          <label class="flow-node" for="en-api-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Launch</span></label>
+        </div>
+        <div aria-live="polite" class="flow-panels">
+          <div class="flow-panel" id="en-api-map-detail-0"><p class="flow-eyebrow">Step 1 / 4</p><p class="flow-title"><strong>Agree on scope and permissions</strong></p><p>Checking an arrival date and changing a booking are two separate actions. They need different permissions from day one.</p></div>
+          <div class="flow-panel" id="en-api-map-detail-1"><p class="flow-eyebrow">Step 2 / 4</p><p class="flow-title"><strong>Define every response</strong></p><p>In OpenAPI I specify identifiers, payloads and how to tell a missing record from an access issue.</p></div>
+          <div class="flow-panel" id="en-api-map-detail-2"><p class="flow-eyebrow">Step 3 / 4</p><p class="flow-title"><strong>Test edge cases together</strong></p><p>We test a valid booking, a cancelled one, a retry and an unauthorised call, checking what the user sees each time.</p></div>
+          <div class="flow-panel" id="en-api-map-detail-3"><p class="flow-eyebrow">Step 4 / 4</p><p class="flow-title"><strong>Stay close after release</strong></p><p>We agree who handles initial incidents and how to trace a call in logs without copying personal data.</p></div>
+        </div>
+      </fieldset>
+    </div>
+    <div class="workstories">
+      <article class="story" id="en-certification">
+        <p class="kicker">SaaS experience · Avantio</p>
+        <h3>How do we test an integration?</h3>
+        <p>A colleague and I set up two validation paths: a guided recording for simple cases and a joint staging walkthrough for complex ones, checking API logs only when an actual API issue appeared.</p>
+        <details class="case-entry" id="en-chatbot">
+          <summary><span class="case-meta">Read case</span><strong>Turning “we want a chatbot” into an integration plan</strong></summary>
+          <div class="case-copy">
+            <p>External customers wanted to use our API for chatbots or contact centres. We started with what the user needed to accomplish rather than a raw endpoint list.</p>
+            <p>I led several integration projects, guiding partners through data needs, API calls, scenario testing and go-live readiness.</p>
+          </div>
+        </details>
+        <details class="case-entry" id="en-errors">
+          <summary><span class="case-meta">Read case</span><strong>When an error message gives no next step</strong></summary>
+          <div class="case-copy">
+            <p>Generic error messages left partners unable to tell access issues from other failures, creating recurring support escalations.</p>
+            <p>I built an internal analysis tool linking partner questions, integration progress and repeated issues to propose clearer API errors and documentation to Product and Engineering.</p>
+          </div>
+        </details>
+      </article>
+      <article class="story" id="en-caixabank">
+        <p class="kicker">Banking experience · NTT DATA</p>
+        <h3>What happens when a lookup fails?</h3>
+        <p>In banking I learned that errors are part of the contract. At CaixaBank I worked with business and engineering teams to define exact behaviour whenever data was missing or an operation was rejected.</p>
+        <details class="case-entry" id="en-sabadell">
+          <summary><span class="case-meta">Banco Sabadell</span><strong>REST services and batch processing</strong></summary>
+          <div class="case-copy"><p>At Banco Sabadell I worked on REST services and batch jobs, optimised Oracle SQL queries and collaborated with QA on validation.</p></div>
+        </details>
+        <details class="case-entry" id="en-santander">
+          <summary><span class="case-meta">Santander</span><strong>Payment microservices</strong></summary>
+          <div class="case-copy"><p>At Santander I worked on payment microservices with Java and Spring Boot, PostgreSQL persistence and Postman API validation across dev and pre-production.</p></div>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <section class="section projects" id="en-projects">
+    <header class="section-head">
+      <p class="kicker">Public code &amp; prototypes</p>
+      <h2>Projects <em>&amp; demos</em></h2>
+      <p>Auditable public repositories and personal prototypes showing how I build APIs, automations, web apps and self-hosted infrastructure.</p>
+    </header>
+    <div aria-label="Filter projects" class="filters" hidden="" role="group">
+      <button aria-pressed="false" data-filter="integration" type="button">Integrations &amp; AI</button>
+      <button aria-pressed="false" data-filter="apps" type="button">Applications</button>
+      <button aria-pressed="false" data-filter="infra" type="button">Infrastructure</button>
+    </div>
+    <div class="cards">
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-desk"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>Integration Desk</h3></div></div>
+        <div class="card-text"><p>Triage partner requests and draft replies for review with n8n or Node.js.</p>
+        <details class="case" id="en-webhooks"><summary aria-label="Details · Integration Desk">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Uses synthetic examples to classify integration issues and prepare drafts. The demo workflow never sends messages or retries automatically.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a><a aria-label="OpenAPI · Integration Desk" class="project-link" href="https://github.com/adrisan86/integration-desk/blob/main/openapi.json">OpenAPI<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-job"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>JobNavigator Community</h3></div></div>
+        <div class="card-text"><p>An adaptation of JobNavigator by vesaias for tracking applications and documents.</p>
+        <details class="case" id="en-jobnavigator"><summary aria-label="Details · JobNavigator Community">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Adapted from <a href="https://github.com/vesaias/jobnavigator">JobNavigator by vesaias</a>: stage board, visible priorities and separation of reusable résumés from cover letters.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · JobNavigator Community" class="project-link" href="https://github.com/adrisan86/jobnavigator-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="integration">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-replay"></use></svg></div><div class="card-text"><p class="kicker">Integrations &amp; AI</p><h3>Replay Check · n8n</h3></div></div>
+        <div class="card-text"><p>Decide whether a failed webhook is worth retrying with a clear audit trail.</p>
+        <details class="case"><summary aria-label="Details · Replay Check · n8n">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Fictional-data demo explaining delivery failures, assessing retries and leaving a review note before taking action.</p></div></details></div>
+        <div class="card-links"><span class="note">Private project</span></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-ritmo"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Ritmo</h3></div></div>
+        <div class="card-text"><p>Self-hosted web player for browsing your own music library from mobile.</p>
+        <details class="case" id="en-audio"><summary aria-label="Details · Ritmo">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Collection-first mobile navigation keeping the public edition strictly separated from personal libraries.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Ritmo" class="project-link" href="https://github.com/adrisan86/ritmo-player">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cesta"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Smart Grocery Basket</h3></div></div>
+        <div class="card-text"><p>Calculate when an extra store stop actually pays off once travel cost is included.</p>
+        <details class="case" id="en-basket"><summary aria-label="Details · Smart Grocery Basket">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Integer-cent calculation across all 255 non-empty combinations of the sample catalogue; ties favour fewer stops.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Smart Grocery Basket" class="project-link" href="https://github.com/adrisan86/smart-grocery-basket">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a><a aria-label="Try · Smart Grocery Basket" class="project-link" href="https://adrisan86.github.io/smart-grocery-basket/">Try<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-absolute"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Absolute Ear</h3></div></div>
+        <div class="card-text"><p>Browser-local ear training with tuner, virtual piano and MusicXML reader.</p>
+        <details class="case"><summary aria-label="Details · Absolute Ear">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Runs fully locally with a synthetic score so users can practise without uploading files to any server.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Absolute Ear" class="project-link" href="https://github.com/adrisan86/absolute-ear-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="apps">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-cad"></use></svg></div><div class="card-text"><p class="kicker">Applications</p><h3>Image to CAD Community</h3></div></div>
+        <div class="card-text"><p>Convert visual references into editable SVG contours for FreeCAD.</p>
+        <details class="case" id="en-cad"><summary aria-label="Details · Image to CAD Community">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Extracts editable geometry while keeping tolerances, dimensions and print prep under manual review.</p></div></details></div>
+        <div class="card-links"><a aria-label="GitHub · Image to CAD Community" class="project-link" href="https://github.com/adrisan86/image-to-cad-community">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-survival"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Survival Station</h3></div></div>
+        <div class="card-text"><p>Local portal with maps, guides and references built to work completely offline.</p>
+        <details class="case"><summary aria-label="Details · Survival Station">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Prioritises offline reliability and fast lookup when connectivity drops.</p></div></details></div>
+        <div class="card-links"><span class="note">Private project</span></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-kanvas"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Kanvas</h3></div></div>
+        <div class="card-text"><p>Change control separating staging, review and deployment with explicit approval.</p>
+        <details class="case" id="en-operations"><summary aria-label="Details · Kanvas">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Provides operational traceability so teams know what changed and what to do if a rollout fails.</p></div></details></div>
+        <div class="card-links"><span class="note">Private project</span></div>
+      </article>
+      <article class="card" data-category="infra">
+        <div class="card-head"><div class="art"><svg aria-hidden="true" class="icon" height="20" width="20"><use href="#i-monitor"></use></svg></div><div class="card-text"><p class="kicker">Infrastructure</p><h3>Pi Monitor</h3></div></div>
+        <div class="card-text"><p>Operational view of uptime, temperature, storage and services in a home lab.</p>
+        <details class="case"><summary aria-label="Details · Pi Monitor">Details<i aria-hidden="true" class="toggle"></i></summary><div class="case-copy"><p>Brings key signals together so incidents can be investigated without juggling tools.</p></div></details></div>
+        <div class="card-links"><span class="note">Private project</span></div>
+      </article>
+    </div>
+  </section>
+
+  <aside class="mid">
+    <div>
+      <h2>Want to see the live demo <em>or review a workflow?</em></h2>
+      <p>We can walk through your current process on a short call, or you can download my technical CV.</p>
+    </div>
+    <div class="quick">
+      <a class="button" data-contact="" href="#en-contact">Start a conversation</a>
+      <a class="plain download" download="" href="cv/adrian-sanchis-en.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></svg>Download CV</a>
+    </div>
+  </aside>
+
+  <section class="section experience" id="en-experience">
+    <header class="section-head">
+      <p class="kicker">Credentials</p>
+      <h2>Professional <em>track record</em></h2>
+    </header>
+    <div class="timeline">
+      <details class="role" open="">
+        <summary><span class="date">2026</span><span><strong>Avantio</strong><span class="role-name">Technical Integration Manager</span><span class="role-lead">Partner integrations in a vacation-rental SaaS.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Guided external teams connecting chatbots and contact centres to the booking API.</li><li>Worked with Product and Support to clarify error contracts and automated repetitive tasks with n8n.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2024–2026</span><span><strong>NTT DATA · CaixaBank</strong><span class="role-name">Software consultant / API design</span><span class="role-lead">Functional analysis and API-first contracts in banking.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Turned functional requirements into OpenAPI/Swagger and YAML contracts in a MuleSoft environment alongside architecture and engineering.</li><li>Specified payloads, error responses, LLD and UML docs, supporting validation and delivery across environments.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2023–2024</span><span><strong>NTT DATA · Banco Sabadell</strong><span class="role-name">Software consultant</span><span class="role-lead">REST services, Oracle and batch processing.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Built REST services and batch jobs for data exchange, optimised Oracle SQL queries and partnered with QA on validation.</li></ul>
+      </details>
+      <details class="role">
+        <summary><span class="date">2022–2023</span><span><strong>NTT DATA · Santander</strong><span class="role-name">Software consultant</span><span class="role-lead">Payment microservices.</span></span><i aria-hidden="true" class="toggle"></i></summary>
+        <ul><li>Developed Java and Spring Boot payment microservices with PostgreSQL persistence and Postman API validation.</li></ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section background">
+    <header class="section-head">
+      <p class="kicker">Technical foundation</p>
+      <h2>Education <em>&amp; stack</em></h2>
+    </header>
+    <p class="degree">B.Sc. in Telecommunications Electronic Engineering · Universitat de València · 2018–2022</p>
+    <ul class="stack-grid">
+      <li><strong>Integrations</strong>REST, OpenAPI/Swagger, YAML, OAuth/authentication, webhooks, n8n and Postman.</li>
+      <li><strong>Engineering</strong>TypeScript/Node.js, Next.js, Java, Spring Boot, SQL, Oracle, PostgreSQL, JUnit and Playwright.</li>
+      <li><strong>Delivery</strong>Jira, Scrum/Kanban, technical documentation, partner certification and UAT.</li>
+      <li><strong>Languages</strong>Native Spanish and professional English.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="en-homelab-title" class="section lab-case" id="en-homelab">
+    <header class="section-head">
+      <p class="kicker">Homelab &amp; hands-on engineering</p>
+      <h2 id="en-homelab-title">From sketch <em>to 3D print</em></h2>
+      <p>Outside business software I also design practical hardware. To mount a rear bicycle light beneath the saddle, I modelled a parametric bracket in three seatpost diameters.</p>
+      <div aria-label="Diameters in millimetres" class="sizes"><span>Ø 27.2</span><span>Ø 31.6</span><span>Ø 34.9</span> mm</div>
+    </header>
+    <figure class="lab-figure">
+      <fieldset class="flow-map">
+        <legend>From brief to part</legend>
+        <input aria-controls="en-cad-map-detail-0" checked="" class="flow-choice" id="en-cad-map-0" name="en-cad-map" type="radio"/>
+        <input aria-controls="en-cad-map-detail-1" class="flow-choice" id="en-cad-map-1" name="en-cad-map" type="radio"/>
+        <input aria-controls="en-cad-map-detail-2" class="flow-choice" id="en-cad-map-2" name="en-cad-map" type="radio"/>
+        <input aria-controls="en-cad-map-detail-3" class="flow-choice" id="en-cad-map-3" name="en-cad-map" type="radio"/>
+        <div class="flow-nodes">
+          <label class="flow-node" for="en-cad-map-0"><span aria-hidden="true" class="flow-number">01</span><span>Measurement</span></label>
+          <label class="flow-node" for="en-cad-map-1"><span aria-hidden="true" class="flow-number">02</span><span>Sketch</span></label>
+          <label class="flow-node" for="en-cad-map-2"><span aria-hidden="true" class="flow-number">03</span><span>Model</span></label>
+          <label class="flow-node" for="en-cad-map-3"><span aria-hidden="true" class="flow-number">04</span><span>Print</span></label>
+        </div>
+        <div aria-live="polite" class="flow-panels">
+          <div class="flow-panel" id="en-cad-map-detail-0"><p class="flow-eyebrow">Step 1 / 4</p><p class="flow-title"><strong>Start with the real measurement</strong></p><p>Measure the seatpost diameter (for example 31.6 mm) so the curved cradle matches the tube.</p></div>
+          <div class="flow-panel" id="en-cad-map-detail-1"><p class="flow-eyebrow">Step 2 / 4</p><p class="flow-title"><strong>Mount without drilling</strong></p><p>L-shaped bracket for a Wurkkos HD03 light with zip-tie channels that leave the frame untouched.</p></div>
+          <div class="flow-panel" id="en-cad-map-detail-2"><p class="flow-eyebrow">Step 3 / 4</p><p class="flow-title"><strong>Parametric FreeCAD model</strong></p><p>Adjust the tube radius without redrawing the whole bracket and inspect geometry before exporting.</p></div>
+          <div class="flow-panel" id="en-cad-map-detail-3"><p class="flow-eyebrow">Step 4 / 4</p><p class="flow-title"><strong>Fit check in STL</strong></p><p>Export each size as STL to verify light visibility, grip and tyre clearance.</p></div>
+        </div>
+      </fieldset>
+    </figure>
+    <a class="plain" href="https://github.com/adrisan86/image-to-cad-community">View Image to CAD repository<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+  </section>
+
+  <section aria-labelledby="en-faq-title" class="section" id="en-faq">
+    <header class="section-head">
+      <p class="kicker">FAQ</p>
+      <h2 id="en-faq-title">How we <em>get started</em></h2>
+    </header>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What kinds of projects are the best fit?</summary>
+        <p>Integrations between tools that currently require manual copy-paste, n8n and AI automations with human oversight, and custom backend/web builds with automated tests.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you only work in vacation rentals?</summary>
+        <p>No. The consultancy works across industries; vacation rental is the first vertical with a complete end-to-end demo thanks to direct experience certifying partner API integrations in that sector.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How is scope defined before starting?</summary>
+        <p>We begin with a short discovery call focused on one concrete problem, agreeing on scope, verifiable deliverables, support boundaries and code ownership before writing code.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I see the Linde Stays demo and chat widget live?</summary>
+        <p>Yes. Because it is a private technical environment with fictional data, I can walk you through the web, mock PMS, reception inbox and chat widget in a brief live session.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="en-contact">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2>Shall we <em>talk?</em></h2>
+      <p>Tell me which process you want to automate or which integration needs to reach production. No fictitious forms—direct contact.</p>
+    </div>
+    <div class="actions">
+      <a class="mail" href="mailto:adrian.sanchisro24@gmail.com?subject=Sanchis%20Digital%20Engineering%20enquiry&amp;body=Hi%20Adri%C3%A1n%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20project%20or%20integration%E2%80%A6">Send an email</a>
+      <a class="button" href="https://www.linkedin.com/in/adri%C3%A1n-sanchis-rodr%C3%ADguez-001b53138/">LinkedIn<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+      <a class="plain" href="https://github.com/adrisan86">GitHub<svg aria-hidden="true" class="icon" height="16" width="16"><use href="#i-open"></use></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <span>Sanchis Digital Engineering (provisional brand) · Adrián Sanchis Rodríguez · Valencia</span>
+  <a class="ux-up" aria-label="Back to top" href="#en-top"><svg aria-hidden="true" class="icon" height="18" width="18"><use href="#i-up"></use></svg></a>
+</footer>
+</div>
+</body>
+</html>

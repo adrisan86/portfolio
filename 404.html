@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="referrer" content="no-referrer"/>
+  <title>404 · Sanchis Digital Engineering</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .not-found { min-height: 100svh; display: grid; place-items: center; padding: 2rem; text-align: center; }
+    .not-found-card { max-width: 34rem; padding: 2.5rem; border-radius: 1.25rem; background: var(--surface); border: 1px solid var(--border); }
+    .not-found-code { font-family: var(--mono); color: var(--accent); font-size: .9rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .75rem; }
+    .not-found-card h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1rem; }
+    .not-found-card p { color: var(--muted); margin-bottom: 1.75rem; }
+    .not-found-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .85rem; }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <div class="not-found-card">
+      <p class="not-found-code">HTTP 404 · Not Found</p>
+      <h1>Página no encontrada</h1>
+      <p>La ruta que buscas no existe o ha cambiado. Puedes volver al inicio en español o en inglés.</p>
+      <div class="not-found-actions">
+        <a class="button" href="./">Volver al inicio (ES)</a>
+        <a class="plain" href="./#en-start">Back to home (EN)</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
